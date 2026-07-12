@@ -53,7 +53,7 @@ export function validateContent(data) {
       if (!Array.isArray(m.cast) || m.cast.length === 0) {
         errors.push('meta: cast must be a non-empty array');
       }
-      (m.cast || []).forEach((c, i) => {
+      (Array.isArray(m.cast) ? m.cast : []).forEach((c, i) => {
         if (!c.name) errors.push(`meta.cast[${i}]: missing name`);
         if (!c.role) errors.push(`meta.cast[${i}]: missing role`);
       });

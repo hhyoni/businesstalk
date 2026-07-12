@@ -65,4 +65,11 @@ describe('validateContent', () => {
     bad.meta = { company: 'X', synopsis: 'y', cast: [{ name: 'A' }] };
     expect(validateContent(bad).some((e) => e.includes('meta.cast[0]') && e.includes('role'))).toBe(true);
   });
+  it('flags a non-array cast without throwing', () => {
+    const bad = JSON.parse(JSON.stringify(valid));
+    bad.meta = { company: 'X', synopsis: 'y', cast: 'not-an-array' };
+    let result;
+    expect(() => { result = validateContent(bad); }).not.toThrow();
+    expect(result.some((e) => e.includes('cast'))).toBe(true);
+  });
 });
