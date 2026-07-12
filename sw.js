@@ -1,4 +1,4 @@
-const CACHE = 'smalltalk-v4';
+const CACHE = 'businesstalk-v1';
 const ASSETS = [
   './',
   './index.html',

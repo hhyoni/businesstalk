@@ -1,7 +1,7 @@
 :root {
   --bg: #0f1117; --panel: #181b24; --line: #262a36;
-  --text: #e8eaf0; --muted: #8a8f9c; --accent: #3b6ef0;
-  --them: #262a36; --me: #3b6ef0; --gold: #ffd479;
+  --text: #e8eaf0; --muted: #8a8f9c; --accent: #2ecc9b;
+  --them: #262a36; --me: #1f8f6f; --gold: #ffd479;
 }
 * { box-sizing: border-box; }
 body {
