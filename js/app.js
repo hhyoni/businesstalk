@@ -37,14 +37,14 @@ function render() {
     const cat = byId(content.categories, hash.replace('#/category/', ''));
     appEl.innerHTML = cat
       ? renderSituationList(cat, content.situations, store)
-      : renderHome(content.categories, content.situations, store);
+      : renderHome(content.categories, content.situations, store, content.meta);
   } else if (hash.startsWith('#/situation/')) {
     const sit = byId(content.situations, hash.replace('#/situation/', ''));
     if (sit) {
       currentSituation = sit;
       appEl.innerHTML = renderPractice(sit, store);
     } else {
-      appEl.innerHTML = renderHome(content.categories, content.situations, store);
+      appEl.innerHTML = renderHome(content.categories, content.situations, store, content.meta);
     }
   } else if (hash === '#/favorites') {
     const favs = store.getFavorites()
@@ -57,7 +57,7 @@ function render() {
       `검색: "${q}"`, searchSituations(content.situations, q), store,
     );
   } else {
-    appEl.innerHTML = renderHome(content.categories, content.situations, store);
+    appEl.innerHTML = renderHome(content.categories, content.situations, store, content.meta);
   }
   window.scrollTo(0, 0);
 }

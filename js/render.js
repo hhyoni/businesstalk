@@ -12,7 +12,27 @@ export function categoryProgress(category, situations, store) {
 
 const byOrder = (a, b) => (a.order || 0) - (b.order || 0);
 
-export function renderHome(categories, situations, store) {
+export function renderStory(meta) {
+  if (!meta) return '';
+  const cast = (meta.cast || []).map((c) => `<div class="cast-card">
+      <span class="cast-avatar" aria-hidden="true"></span>
+      <span class="cast-info">
+        <span class="cast-name">${escapeHtml(c.name)}</span>
+        <span class="cast-role">${escapeHtml(c.role)}</span>
+      </span>
+    </div>`).join('');
+  return `<section class="story">
+    <div class="story-hero">
+      <p class="story-brand">${escapeHtml(meta.company)}</p>
+      ${meta.tagline ? `<h2 class="story-tagline">${escapeHtml(meta.tagline)}</h2>` : ''}
+      <p class="story-synopsis">${escapeHtml(meta.synopsis)}</p>
+    </div>
+    <div class="cast-list">${cast}</div>
+    <a class="story-cta" href="#categories">연습 시작하기 →</a>
+  </section>`;
+}
+
+export function renderHome(categories, situations, store, meta) {
   const cards = [...categories].sort(byOrder).map((c) => {
     const { done, total } = categoryProgress(c, situations, store);
     return `<button class="cat-card" data-route="#/category/${c.id}">
@@ -22,13 +42,14 @@ export function renderHome(categories, situations, store) {
     </button>`;
   }).join('');
   return `<section class="screen home">
+    ${renderStory(meta)}
     <div class="search-bar">
       <input id="search-input" type="search" placeholder="상황·표현 검색" autocomplete="off" />
     </div>
     <div class="quick-links">
       <button class="quick-link" data-route="#/favorites">⭐ 즐겨찾기</button>
     </div>
-    <div class="cat-grid">${cards}</div>
+    <div class="cat-grid" id="categories">${cards}</div>
   </section>`;
 }
 
