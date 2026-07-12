@@ -67,6 +67,13 @@ document.addEventListener('click', (e) => {
   const routeEl = e.target.closest('[data-route]');
   if (routeEl) { location.hash = routeEl.dataset.route; return; }
 
+  const scrollEl = e.target.closest('[data-scroll]');
+  if (scrollEl) {
+    const target = document.getElementById(scrollEl.dataset.scroll);
+    if (target) target.scrollIntoView({ behavior: 'smooth' });
+    return;
+  }
+
   const speakEl = e.target.closest('[data-speak]');
   if (speakEl && currentSituation) {
     if (!speaker.supported) { toast('이 기기는 음성 재생을 지원하지 않아요.'); return; }

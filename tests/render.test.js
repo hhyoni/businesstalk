@@ -92,4 +92,9 @@ describe('renderHome with meta', () => {
     expect(html).not.toContain('Vireo Wellness');
     expect(html).toContain('안부');
   });
+
+  it('gives the category grid the id the story CTA targets', () => {
+    const html = renderHome(categories, situations, storeStub, meta);
+    expect(html).toContain('id="categories"');
+  });
 });

@@ -28,7 +28,7 @@ export function renderStory(meta) {
       <p class="story-synopsis">${escapeHtml(meta.synopsis)}</p>
     </div>
     <div class="cast-list">${cast}</div>
-    <a class="story-cta" href="#categories">연습 시작하기 →</a>
+    <button class="story-cta" type="button" data-scroll="categories">연습 시작하기 →</button>
   </section>`;
 }
 

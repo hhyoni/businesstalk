@@ -1,13 +1,13 @@
 const KEYS = {
-  progress: 'smalltalk:progress',
-  favorites: 'smalltalk:favorites',
+  progress: 'businesstalk:progress',
+  favorites: 'businesstalk:favorites',
 };
 
 // Returns a storage object that definitely works. If the provided storage
 // throws (private mode, disabled), fall back to an in-memory shim.
 function safeStorage(storage) {
   try {
-    const probe = '__smalltalk_probe__';
+    const probe = '__businesstalk_probe__';
     storage.setItem(probe, '1');
     storage.removeItem(probe);
     return storage;
