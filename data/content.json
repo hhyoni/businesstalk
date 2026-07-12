@@ -372,8 +372,8 @@
         },
         {
           "speaker": "them",
-          "en": "It's ten billion CFU equivalent, but our microencapsulation keeps the volume low.",
-          "ko": "100억 CFU 상당이지만, 저희 미세캡슐화 덕분에 부피는 낮게 유지됩니다."
+          "en": "It's ten billion cells equivalent, but our microencapsulation keeps the volume low.",
+          "ko": "100억 셀(균체) 상당이지만, 저희 미세캡슐화 덕분에 부피는 낮게 유지됩니다."
         },
         {
           "speaker": "me",
@@ -707,7 +707,7 @@
         },
         {
           "speaker": "me",
-          "en": "That's the end-of-shelf-life count. We overage at production to guarantee 10 billion CFU through the full 24-month period.",
+          "en": "That's the end-of-shelf-life count. We build in an overage at production to guarantee 10 billion CFU through the full 24-month period.",
           "ko": "그건 유통기한 말 기준 수치예요. 24개월 전 기간 동안 100억 CFU를 보장하기 위해 생산 시 함량을 상향 투입합니다."
         },
         {
@@ -973,7 +973,7 @@
         {
           "speaker": "them",
           "en": "One of our accounts wants to launch their own private-label version of your immune gummy. Is a custom OEM run something Vireo would take on?",
-          "ko": "저희 거래처 한 곳이 유나 님네 면역 구미의 자체 PB 버전을 출시하고 싶어 해요. 맞춤 OEM 생산을 비레오에서 맡아 주실 수 있나요?"
+          "ko": "저희 거래처 한 곳이 유나 님 회사의 면역 구미의 자체 PB 버전을 출시하고 싶어 해요. 맞춤 OEM 생산을 비레오에서 맡아 주실 수 있나요?"
         },
         {
           "speaker": "me",
@@ -2030,7 +2030,7 @@
         {
           "speaker": "me",
           "en": "That's right, Dr. Weber. Before we go further, could you walk me through the spec sheet? I'm particularly interested in the standardization level.",
-          "ko": "맞습니다, 웨버 박사님. 더 진행하기 전에 스펙 시트를 설명해 주시겠어요? 특히 표준화 수준이 궁금합니다."
+          "ko": "맞습니다, 베버 박사님. 더 진행하기 전에 스펙 시트를 설명해 주시겠어요? 특히 표준화 수준이 궁금합니다."
         },
         {
           "speaker": "them",
@@ -2905,7 +2905,7 @@
         {
           "speaker": "them",
           "en": "Thanks for reaching out, Yuna. I understand Vireo is preparing to launch a supplement in the Japanese market?",
-          "ko": "연락 주셔서 감사합니다, 유나 씨. 바이레오가 일본 시장에 보충제 출시를 준비 중이라고 들었는데요?"
+          "ko": "연락 주셔서 감사합니다, 유나 씨. 비레오가 일본 시장에 보충제 출시를 준비 중이라고 들었는데요?"
         },
         {
           "speaker": "me",
