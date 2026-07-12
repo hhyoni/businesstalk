@@ -43,5 +43,22 @@ export function validateContent(data) {
     });
   });
 
+  if (data.meta !== undefined) {
+    const m = data.meta;
+    if (!m || typeof m !== 'object') {
+      errors.push('meta: must be an object when present');
+    } else {
+      if (!m.company) errors.push('meta: missing company');
+      if (!m.synopsis) errors.push('meta: missing synopsis');
+      if (!Array.isArray(m.cast) || m.cast.length === 0) {
+        errors.push('meta: cast must be a non-empty array');
+      }
+      (m.cast || []).forEach((c, i) => {
+        if (!c.name) errors.push(`meta.cast[${i}]: missing name`);
+        if (!c.role) errors.push(`meta.cast[${i}]: missing role`);
+      });
+    }
+  }
+
   return errors;
 }

@@ -40,4 +40,29 @@ describe('validateContent', () => {
     bad.situations[0].keyExpressions = [];
     expect(validateContent(bad).some((e) => e.includes('keyExpressions'))).toBe(true);
   });
+  it('accepts valid content with a meta block', () => {
+    const withMeta = JSON.parse(JSON.stringify(valid));
+    withMeta.meta = {
+      company: 'Vireo Wellness',
+      tagline: '글로벌로 뻗어가는 K-웰니스 기업, 그리고 당신',
+      synopsis: 'R&D센터 연구원인 당신의 이야기.',
+      cast: [{ name: 'You (유나)', role: 'R&D 연구원', note: '주인공' }],
+    };
+    expect(validateContent(withMeta)).toEqual([]);
+  });
+  it('flags a meta block missing company', () => {
+    const bad = JSON.parse(JSON.stringify(valid));
+    bad.meta = { synopsis: 'x', cast: [{ name: 'A', role: 'B' }] };
+    expect(validateContent(bad).some((e) => e.includes('meta') && e.includes('company'))).toBe(true);
+  });
+  it('flags a meta block with empty cast', () => {
+    const bad = JSON.parse(JSON.stringify(valid));
+    bad.meta = { company: 'X', synopsis: 'y', cast: [] };
+    expect(validateContent(bad).some((e) => e.includes('cast'))).toBe(true);
+  });
+  it('flags a cast member missing role', () => {
+    const bad = JSON.parse(JSON.stringify(valid));
+    bad.meta = { company: 'X', synopsis: 'y', cast: [{ name: 'A' }] };
+    expect(validateContent(bad).some((e) => e.includes('meta.cast[0]') && e.includes('role'))).toBe(true);
+  });
 });
