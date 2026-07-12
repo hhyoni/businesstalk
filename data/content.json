@@ -2365,6 +2365,1847 @@
           "ko": "목표 일정이 포함된 시정 조치 계획"
         }
       ]
+    },
+    {
+      "id": "marketing-campaign",
+      "categoryId": "marketing",
+      "title": "글로벌 캠페인 기획 회의",
+      "order": 1,
+      "dialogue": [
+        {
+          "speaker": "them",
+          "en": "Yuna, thanks for joining. We're building the global campaign around the new probiotic line, and I want the science front and center.",
+          "ko": "유나 씨, 와줘서 고마워요. 새 프로바이오틱스 라인을 중심으로 글로벌 캠페인을 준비 중인데, 과학적인 부분을 전면에 내세우고 싶어요."
+        },
+        {
+          "speaker": "me",
+          "en": "Happy to help. What's the core message you're leaning towards?",
+          "ko": "기꺼이 도울게요. 핵심 메시지는 어떤 방향으로 생각하고 계세요?"
+        },
+        {
+          "speaker": "them",
+          "en": "Something like 'gut health you can feel in two weeks.' Does the data actually back that up?",
+          "ko": "'2주 만에 체감하는 장 건강' 같은 거요. 데이터가 실제로 그걸 뒷받침하나요?"
+        },
+        {
+          "speaker": "me",
+          "en": "Partially. Our human trial showed significant improvement at four weeks, not two. I'd be uncomfortable promising a two-week effect.",
+          "ko": "부분적으로만요. 인체적용시험에서 유의미한 개선이 나타난 건 2주가 아니라 4주 시점이었어요. 2주 효과를 약속하는 건 곤란합니다."
+        },
+        {
+          "speaker": "them",
+          "en": "Fair enough — 'feel the difference in four weeks' still works creatively. What makes this strain stand out from competitors?",
+          "ko": "알겠어요 — '4주 만에 느끼는 변화'도 크리에이티브 측면에서 충분히 통해요. 이 균주가 경쟁사 대비 돋보이는 점은 뭔가요?"
+        },
+        {
+          "speaker": "me",
+          "en": "It's a patented strain with proven survivability through stomach acid — over 90% of the cells reach the gut alive. That's a genuine differentiator we can substantiate.",
+          "ko": "위산에서의 생존율이 입증된 특허 균주예요 — 균의 90% 이상이 살아서 장까지 도달합니다. 이건 근거를 댈 수 있는 진짜 차별점이에요."
+        },
+        {
+          "speaker": "them",
+          "en": "I love that — 'survives the journey' could be the campaign hook. Could you put together a one-pager on the strain story for the creative team?",
+          "ko": "그거 마음에 드네요 — '끝까지 살아서 도달한다'를 캠페인 훅으로 쓸 수 있겠어요. 크리에이티브팀을 위해 균주 스토리를 한 장짜리로 정리해 줄 수 있어요?"
+        },
+        {
+          "speaker": "me",
+          "en": "Sure, I'll draft it in plain language and flag which claims are supported by data and which need softer wording.",
+          "ko": "물론이죠. 쉬운 표현으로 초안을 만들고, 데이터로 뒷받침되는 문구와 완화된 표현이 필요한 문구를 구분해서 표시할게요."
+        }
+      ],
+      "keyExpressions": [
+        {
+          "en": "front and center",
+          "ko": "전면에, 가장 눈에 띄는 위치에"
+        },
+        {
+          "en": "Does the data back that up?",
+          "ko": "데이터가 그걸 뒷받침하나요?"
+        },
+        {
+          "en": "a genuine differentiator",
+          "ko": "진짜 차별화 포인트"
+        },
+        {
+          "en": "put together a one-pager",
+          "ko": "한 장짜리 요약 자료를 만들다"
+        },
+        {
+          "en": "flag which claims are supported",
+          "ko": "어떤 주장이 근거가 있는지 표시하다"
+        }
+      ]
+    },
+    {
+      "id": "marketing-claim",
+      "categoryId": "marketing",
+      "title": "마케팅 문구·효능 클레임 검토",
+      "order": 2,
+      "dialogue": [
+        {
+          "speaker": "them",
+          "en": "I've sent over the draft copy for the collagen drink. Can we go through the claims line by line?",
+          "ko": "콜라겐 드링크 시안 문구를 보내드렸어요. 클레임을 한 줄씩 같이 검토할 수 있을까요?"
+        },
+        {
+          "speaker": "me",
+          "en": "I've already marked it up. The first issue is 'reverses skin aging' — that reads like a drug claim, and regulators will flag it immediately.",
+          "ko": "이미 검토 표시를 해뒀어요. 첫 번째 문제는 '피부 노화를 되돌린다'인데, 이건 의약품 수준의 표현이라 규제 당국이 바로 문제 삼을 거예요."
+        },
+        {
+          "speaker": "them",
+          "en": "What can we say instead without losing the punch?",
+          "ko": "임팩트를 잃지 않으면서 대신 뭐라고 표현할 수 있을까요?"
+        },
+        {
+          "speaker": "me",
+          "en": "Stick to what the clinical data shows: 'helps improve skin elasticity and hydration.' It's an approved functional claim, so we're on solid ground.",
+          "ko": "임상 데이터가 보여주는 범위로 가시죠. '피부 탄력과 보습 개선에 도움을 줄 수 있음'이요. 승인된 기능성 표현이라 문제될 게 없어요."
+        },
+        {
+          "speaker": "them",
+          "en": "Okay. What about '98% of users saw visible results'? That came from our post-launch survey.",
+          "ko": "알겠어요. '사용자의 98%가 눈에 띄는 효과를 봤다'는요? 그건 출시 후 설문에서 나온 수치예요."
+        },
+        {
+          "speaker": "me",
+          "en": "A satisfaction survey isn't efficacy substantiation. If we use it, we have to label it clearly as a consumer perception survey with the sample size disclosed.",
+          "ko": "만족도 설문은 효능의 근거가 될 수 없어요. 쓰려면 소비자 인식 조사라는 점과 표본 수를 명확히 표기해야 합니다."
+        },
+        {
+          "speaker": "them",
+          "en": "Understood. Last one — can we mention the ingredient is 'clinically proven'?",
+          "ko": "알겠습니다. 마지막으로, 원료가 '임상적으로 입증됐다'고 언급해도 될까요?"
+        },
+        {
+          "speaker": "me",
+          "en": "Yes, for the branded ingredient itself — the supplier ran a placebo-controlled trial. Just tie the phrase to the ingredient, not the finished product.",
+          "ko": "네, 브랜드 원료 자체에 대해서는 가능해요 — 공급사가 위약 대조 시험을 진행했거든요. 다만 그 표현은 완제품이 아니라 원료에만 연결해서 쓰세요."
+        },
+        {
+          "speaker": "them",
+          "en": "That's a subtle but important distinction. I'll revise the copy and send it back for a final sign-off.",
+          "ko": "미묘하지만 중요한 차이네요. 문구를 수정해서 최종 승인용으로 다시 보낼게요."
+        },
+        {
+          "speaker": "me",
+          "en": "Sounds good. Once it's clean, I'd still run it past Ms. Tanaka for each target market's regulations.",
+          "ko": "좋아요. 문구가 정리되면 각 타깃 시장 규제에 맞는지 다나카 씨에게도 한 번 검토받는 게 좋겠어요."
+        }
+      ],
+      "keyExpressions": [
+        {
+          "en": "go through it line by line",
+          "ko": "한 줄씩 꼼꼼히 검토하다"
+        },
+        {
+          "en": "that reads like a drug claim",
+          "ko": "그건 의약품 효능 표현처럼 읽힌다"
+        },
+        {
+          "en": "we're on solid ground",
+          "ko": "확실한 근거가 있다, 문제될 게 없다"
+        },
+        {
+          "en": "final sign-off",
+          "ko": "최종 승인"
+        },
+        {
+          "en": "run it past someone",
+          "ko": "~에게 검토를 받다, 의견을 구하다"
+        }
+      ]
+    },
+    {
+      "id": "marketing-influencer",
+      "categoryId": "marketing",
+      "title": "해외 인플루언서 협업 논의",
+      "order": 3,
+      "dialogue": [
+        {
+          "speaker": "them",
+          "en": "Good news — we're close to signing a US wellness influencer with about two million followers for the sleep gummies.",
+          "ko": "좋은 소식이에요 — 수면 젤리 홍보를 위해 팔로워 약 200만 명인 미국 웰니스 인플루언서와 계약 직전이에요."
+        },
+        {
+          "speaker": "me",
+          "en": "That's exciting. What role do you need from R&D on this?",
+          "ko": "기대되네요. 이번 건에서 연구소 쪽에는 어떤 역할이 필요하세요?"
+        },
+        {
+          "speaker": "them",
+          "en": "Two things: a briefing document she can speak from, and a quick call to answer her questions about the ingredients.",
+          "ko": "두 가지요. 그분이 참고해서 말할 수 있는 브리핑 자료 하나랑, 성분 관련 질문에 답해줄 짧은 통화요."
+        },
+        {
+          "speaker": "me",
+          "en": "I can do both. My main concern is overclaiming — influencers tend to say things like 'this cured my insomnia,' which could get us in regulatory trouble.",
+          "ko": "둘 다 가능해요. 제일 걱정되는 건 과장 표현이에요 — 인플루언서들은 '이걸로 불면증이 나았다' 같은 말을 하기 쉬운데, 그러면 규제 문제가 생길 수 있어요."
+        },
+        {
+          "speaker": "them",
+          "en": "Agreed. We're adding do's and don'ts to the contract, but a plain-English guide from you would really help her stay within the lines.",
+          "ko": "동의해요. 계약서에 허용·금지 표현을 넣을 예정이지만, 유나 씨가 쉬운 영어로 가이드를 만들어주면 그분이 선을 지키는 데 큰 도움이 될 거예요."
+        },
+        {
+          "speaker": "me",
+          "en": "I'll prepare approved talking points — what melatonin-free actually means, how the botanical blend works, and safe ways to describe the benefits.",
+          "ko": "승인된 토킹 포인트를 준비할게요 — 멜라토닌 무첨가가 실제로 무슨 뜻인지, 식물성 블렌드가 어떻게 작용하는지, 효능을 안전하게 표현하는 방법까지요."
+        },
+        {
+          "speaker": "them",
+          "en": "Perfect. She also asked whether she can show the manufacturing site in a behind-the-scenes video.",
+          "ko": "완벽해요. 그분이 비하인드 영상으로 생산 시설을 보여줄 수 있는지도 물어봤어요."
+        },
+        {
+          "speaker": "me",
+          "en": "We'd need to clear that with the plant manager first — some areas are off-limits for confidentiality. Let me check and get back to you by tomorrow.",
+          "ko": "그건 먼저 공장장님 승인이 필요해요 — 기밀 유지 때문에 출입 제한 구역이 있거든요. 확인해보고 내일까지 답변드릴게요."
+        }
+      ],
+      "keyExpressions": [
+        {
+          "en": "we're close to signing",
+          "ko": "계약 체결 직전이다"
+        },
+        {
+          "en": "get us in regulatory trouble",
+          "ko": "규제 문제를 일으키다"
+        },
+        {
+          "en": "stay within the lines",
+          "ko": "허용 범위를 지키다, 선을 넘지 않다"
+        },
+        {
+          "en": "approved talking points",
+          "ko": "승인된 발언 요지(공식 멘트 가이드)"
+        },
+        {
+          "en": "clear that with someone",
+          "ko": "~의 승인(허락)을 받다"
+        }
+      ]
+    },
+    {
+      "id": "marketing-launch",
+      "categoryId": "marketing",
+      "title": "신제품 출시 계획 조율",
+      "order": 4,
+      "dialogue": [
+        {
+          "speaker": "them",
+          "en": "We've pencilled in the vitamin-C serum launch for the first week of October. Is that realistic from your side?",
+          "ko": "비타민C 세럼 출시를 10월 첫째 주로 잠정 잡아뒀어요. 연구소 쪽 일정상 현실적인가요?"
+        },
+        {
+          "speaker": "me",
+          "en": "It's tight. The accelerated stability test finishes at the end of August, and if anything fails we'd need at least six weeks to reformulate.",
+          "ko": "빠듯해요. 가속 안정성 시험이 8월 말에 끝나는데, 문제가 생기면 재제형에 최소 6주는 필요하거든요."
+        },
+        {
+          "speaker": "them",
+          "en": "What's the risk level? I'd rather move the date now than announce and pull back later.",
+          "ko": "리스크가 어느 정도예요? 발표해놓고 나중에 철회하느니 지금 날짜를 옮기는 게 낫거든요."
+        },
+        {
+          "speaker": "me",
+          "en": "Honestly, moderate. Vitamin C is notoriously unstable, and we're still monitoring color change at high temperature. I'd build in a two-week buffer.",
+          "ko": "솔직히 중간 정도예요. 비타민C는 원래 안정성이 까다로운 성분이고, 지금도 고온에서의 변색을 모니터링 중이에요. 2주 정도 버퍼를 두는 게 좋겠어요."
+        },
+        {
+          "speaker": "them",
+          "en": "Okay, let's target mid-October. When can you lock the final formula so we can start packaging and photography?",
+          "ko": "좋아요, 그럼 10월 중순으로 잡죠. 패키지 제작과 제품 촬영을 시작하려면 최종 처방은 언제 확정할 수 있어요?"
+        },
+        {
+          "speaker": "me",
+          "en": "The formula itself is frozen — only the shelf-life confirmation is pending. Packaging copy can go ahead, but keep the expiry date field editable.",
+          "ko": "처방 자체는 확정됐고, 유통기한 확인만 남았어요. 패키지 문구 작업은 진행해도 되는데, 유통기한 표기란은 수정 가능하게 남겨두세요."
+        },
+        {
+          "speaker": "them",
+          "en": "Noted. One more thing — the retailers want samples for their buyers by early September. Can production squeeze that in?",
+          "ko": "알겠어요. 하나 더 — 유통사들이 9월 초까지 바이어용 샘플을 원해요. 생산 쪽에서 그 일정을 맞출 수 있을까요?"
+        },
+        {
+          "speaker": "me",
+          "en": "We can run a small pilot batch for samples. I'll confirm the slot with production and share a consolidated timeline by Friday.",
+          "ko": "샘플용으로 소규모 파일럿 배치를 돌릴 수 있어요. 생산팀과 일정 확정하고 금요일까지 통합 타임라인을 공유할게요."
+        },
+        {
+          "speaker": "them",
+          "en": "Brilliant. Let's sync again next week once the timeline is out.",
+          "ko": "좋아요. 타임라인이 나오면 다음 주에 다시 맞춰보죠."
+        },
+        {
+          "speaker": "me",
+          "en": "Will do. I'll loop in QA as well so nothing slips through the cracks.",
+          "ko": "그럴게요. 놓치는 부분이 없도록 품질보증팀도 함께 참여시키겠습니다."
+        }
+      ],
+      "keyExpressions": [
+        {
+          "en": "we've pencilled in the launch",
+          "ko": "출시 일정을 잠정적으로 잡아두다"
+        },
+        {
+          "en": "build in a two-week buffer",
+          "ko": "2주의 여유 기간을 두다"
+        },
+        {
+          "en": "lock the final formula",
+          "ko": "최종 처방(포뮬러)을 확정하다"
+        },
+        {
+          "en": "share a consolidated timeline",
+          "ko": "통합 일정표를 공유하다"
+        },
+        {
+          "en": "nothing slips through the cracks",
+          "ko": "놓치는 부분이 없도록 하다"
+        }
+      ]
+    },
+    {
+      "id": "brand-story",
+      "categoryId": "brand",
+      "title": "브랜드 스토리·포지셔닝 논의",
+      "order": 1,
+      "dialogue": [
+        {
+          "speaker": "them",
+          "en": "Yuna, thanks for jumping in. We're reworking the brand story for the US launch, and I want R&D's voice in it. What genuinely sets our formulations apart?",
+          "ko": "유나 씨, 참여해 줘서 고마워요. 미국 론칭을 앞두고 브랜드 스토리를 다시 다듬고 있는데, R&D의 목소리를 담고 싶어요. 우리 제형이 정말로 차별화되는 지점이 뭘까요?"
+        },
+        {
+          "speaker": "me",
+          "en": "I'd anchor it on evidence. Every hero ingredient we use is backed by human clinical data, not just in-vitro results — that's genuinely rare at our price point.",
+          "ko": "근거를 중심에 놓고 싶어요. 우리가 쓰는 핵심 원료는 전부 시험관 결과가 아니라 인체 임상 데이터로 뒷받침되는데, 이 가격대에서는 정말 드문 일이거든요."
+        },
+        {
+          "speaker": "them",
+          "en": "That's a strong hook. My worry is that 'clinically proven' has become wallpaper — every brand says it. How do we make it ours?",
+          "ko": "강력한 포인트네요. 다만 '임상으로 입증된'이라는 말은 이제 흔해빠져서 걱정이에요 — 모든 브랜드가 그렇게 말하잖아요. 어떻게 우리만의 것으로 만들죠?"
+        },
+        {
+          "speaker": "me",
+          "en": "By being specific. For the probiotic line, we ran our own strain-level trial. Naming the strain and the study gives us proof points competitors can't copy.",
+          "ko": "구체적으로 말하는 거죠. 프로바이오틱스 라인은 우리가 직접 균주 단위 임상을 진행했어요. 균주명과 연구를 명시하면 경쟁사가 베낄 수 없는 근거가 됩니다."
+        },
+        {
+          "speaker": "them",
+          "en": "Lovely. So the positioning could be 'K-wellness with lab-grade rigor' — Korean innovation, but with real data behind every promise.",
+          "ko": "좋아요. 그럼 포지셔닝은 '연구소급 엄밀함을 갖춘 K-웰니스' — 한국의 혁신에, 모든 약속 뒤에 진짜 데이터가 있다는 거죠."
+        },
+        {
+          "speaker": "me",
+          "en": "That fits us well. One caution, though — let's keep the science language tight, or regulators will push back before consumers ever do.",
+          "ko": "우리랑 잘 맞네요. 다만 한 가지 주의할 점은, 과학적 표현을 엄격하게 관리해야 해요. 안 그러면 소비자보다 규제 기관이 먼저 문제 삼을 거예요."
+        },
+        {
+          "speaker": "them",
+          "en": "Fair point. I'll draft the narrative this week, and you can vet every claim before it goes anywhere near a deck or a label.",
+          "ko": "맞는 말이에요. 이번 주에 스토리 초안을 잡을 테니, 자료나 라벨에 들어가기 전에 유나 씨가 모든 클레임을 검증해 주세요."
+        },
+        {
+          "speaker": "me",
+          "en": "Perfect. Send it over and I'll flag anything we can't substantiate, along with alternative wording that we can actually stand behind.",
+          "ko": "좋아요. 보내 주시면 입증할 수 없는 부분은 표시하고, 우리가 실제로 책임질 수 있는 대체 문구도 함께 제안할게요."
+        }
+      ],
+      "keyExpressions": [
+        {
+          "en": "I'd anchor it on evidence",
+          "ko": "근거를 중심에 놓겠다"
+        },
+        {
+          "en": "that's a strong hook",
+          "ko": "강력한 소구 포인트네요"
+        },
+        {
+          "en": "proof points competitors can't copy",
+          "ko": "경쟁사가 베낄 수 없는 근거"
+        },
+        {
+          "en": "vet every claim",
+          "ko": "모든 클레임(효능 문구)을 검증하다"
+        },
+        {
+          "en": "wording we can stand behind",
+          "ko": "우리가 책임질 수 있는 문구"
+        }
+      ]
+    },
+    {
+      "id": "brand-packaging",
+      "categoryId": "brand",
+      "title": "해외향 패키지 디자인 리뷰",
+      "order": 2,
+      "dialogue": [
+        {
+          "speaker": "them",
+          "en": "Right, here's the export packaging mock-up for the collagen jelly sticks. First impressions?",
+          "ko": "자, 콜라겐 젤리 스틱 수출용 패키지 시안이에요. 첫인상이 어때요?"
+        },
+        {
+          "speaker": "me",
+          "en": "Visually it's beautiful, but the front-of-pack claim worries me — 'Reduces wrinkles in 4 weeks' reads like a drug claim in the US market.",
+          "ko": "비주얼은 아주 예쁜데, 전면 클레임이 걱정돼요. '4주 만에 주름 감소'는 미국 시장에서는 의약품 효능 표현처럼 읽히거든요."
+        },
+        {
+          "speaker": "them",
+          "en": "I suspected as much. How do we phrase it so it actually survives regulatory review?",
+          "ko": "그럴 것 같더라고요. 규제 심사를 통과하려면 어떻게 표현해야 할까요?"
+        },
+        {
+          "speaker": "me",
+          "en": "For the US, we'd use a structure/function claim — something like 'supports skin elasticity' — with the mandatory FDA disclaimer on the back panel.",
+          "ko": "미국용은 구조/기능 클레임으로 가야 해요. '피부 탄력 유지에 도움' 같은 식으로요. 그리고 뒷면에 FDA 의무 면책 문구를 넣어야 합니다."
+        },
+        {
+          "speaker": "them",
+          "en": "Noted. What about the ingredient callouts on the front — fish collagen and hyaluronic acid?",
+          "ko": "알겠어요. 전면의 원료 강조 표기는요? 피쉬 콜라겐이랑 히알루론산이요."
+        },
+        {
+          "speaker": "me",
+          "en": "Fish collagen has to tie into the allergen statement — 'Contains fish (tilapia)' — and for the EU version, the hyaluronic acid amount on the front must match the nutrition declaration exactly.",
+          "ko": "피쉬 콜라겐은 알레르기 유발 물질 표시와 연결돼야 해요. '어류(틸라피아) 함유'처럼요. 그리고 EU 버전은 전면의 히알루론산 함량이 영양 성분 표시와 정확히 일치해야 합니다."
+        },
+        {
+          "speaker": "them",
+          "en": "Good catch. Are we going to have space issues once the Supplement Facts panel goes in?",
+          "ko": "잘 짚었어요. Supplement Facts(영양 성분표) 패널이 들어가면 공간 문제가 생길까요?"
+        },
+        {
+          "speaker": "me",
+          "en": "With the current layout, yes. The panel plus the mandatory statements need more room — I'd shrink the lifestyle image rather than the type size.",
+          "ko": "지금 레이아웃대로면 그럴 거예요. 성분표와 의무 표기 문구에 공간이 더 필요하니, 글자 크기보다는 라이프스타일 이미지를 줄이는 게 좋겠어요."
+        },
+        {
+          "speaker": "them",
+          "en": "Agreed. I'll have the studio rework the back panel and route the final copy through Ms. Tanaka for a regulatory check.",
+          "ko": "동의해요. 스튜디오에 뒷면 재작업을 맡기고, 최종 문구는 다나카 씨에게 보내 규제 검토를 받을게요."
+        },
+        {
+          "speaker": "me",
+          "en": "Good call. I'll send you the finalized ingredient list and quantities today so the artwork matches the actual formula.",
+          "ko": "좋은 판단이에요. 아트워크가 실제 배합과 일치하도록 오늘 중으로 확정된 원료 목록과 함량을 보내 드릴게요."
+        }
+      ],
+      "keyExpressions": [
+        {
+          "en": "first impressions?",
+          "ko": "첫인상이 어때요?"
+        },
+        {
+          "en": "it reads like a drug claim",
+          "ko": "의약품 효능 표현처럼 읽힌다"
+        },
+        {
+          "en": "a structure/function claim",
+          "ko": "구조/기능 클레임(건기식에 허용되는 기능성 표현)"
+        },
+        {
+          "en": "good catch",
+          "ko": "잘 짚었어요/좋은 지적이에요"
+        },
+        {
+          "en": "route it through a regulatory check",
+          "ko": "규제 검토를 거치게 하다"
+        }
+      ]
+    },
+    {
+      "id": "brand-guideline",
+      "categoryId": "brand",
+      "title": "브랜드 가이드라인 설명",
+      "order": 3,
+      "dialogue": [
+        {
+          "speaker": "them",
+          "en": "Thanks for walking us through this, Yuna. Before we localize the materials, what are the ground rules for using the Vireo logo?",
+          "ko": "직접 설명해 주셔서 감사해요, 유나 씨. 자료를 현지화하기 전에, Vireo 로고 사용의 기본 원칙부터 알려 주시겠어요?"
+        },
+        {
+          "speaker": "me",
+          "en": "The essentials are in the brand book we shared — the logo always keeps its clear space, and only the approved green or white versions may be used. No recoloring, no stretching.",
+          "ko": "핵심은 공유해 드린 브랜드 북에 있어요. 로고 주변에는 항상 여백을 확보해야 하고, 승인된 그린 또는 화이트 버전만 사용할 수 있습니다. 색 변경이나 비율 왜곡은 안 돼요."
+        },
+        {
+          "speaker": "them",
+          "en": "Understood. What about translating the tagline for our market?",
+          "ko": "알겠습니다. 저희 시장에 맞게 태그라인을 번역하는 건 어떤가요?"
+        },
+        {
+          "speaker": "me",
+          "en": "The tagline stays in English in every market — it's trademarked as-is. You can add a localized subline underneath, but it needs sign-off from Emma's brand team first.",
+          "ko": "태그라인은 모든 시장에서 영어 그대로 유지합니다. 그 형태로 상표 등록이 되어 있거든요. 아래에 현지화된 보조 문구를 넣을 수는 있지만, 먼저 Emma 쪽 브랜드팀의 승인이 필요해요."
+        },
+        {
+          "speaker": "them",
+          "en": "Got it. We'd also like to feature the clinical results in our retail displays. Any restrictions there?",
+          "ko": "알겠습니다. 매장 진열물에 임상 결과도 싣고 싶은데요. 제한 사항이 있나요?"
+        },
+        {
+          "speaker": "me",
+          "en": "That's the sensitive part. Any efficacy claim must be quoted exactly as written in the approved claims list — no paraphrasing — and always with the reference study cited.",
+          "ko": "그 부분이 가장 민감해요. 모든 효능 문구는 승인된 클레임 목록에 적힌 그대로 인용해야 하고, 임의로 바꿔 쓰면 안 됩니다. 그리고 항상 근거 연구를 함께 표기해야 해요."
+        },
+        {
+          "speaker": "them",
+          "en": "That's stricter than most brands we carry, to be honest.",
+          "ko": "솔직히 저희가 취급하는 대부분의 브랜드보다 엄격하네요."
+        },
+        {
+          "speaker": "me",
+          "en": "I know, but it protects both of us. One exaggerated claim can trigger a regulatory complaint and pull the product off the shelves.",
+          "ko": "알아요. 하지만 이건 양쪽 모두를 보호하는 장치예요. 과장된 문구 하나가 규제 민원으로 이어져 제품이 매대에서 내려갈 수도 있거든요."
+        },
+        {
+          "speaker": "them",
+          "en": "Fair enough. Who should we send our draft materials to for approval?",
+          "ko": "일리 있네요. 초안 자료는 승인을 받으려면 어디로 보내면 되나요?"
+        },
+        {
+          "speaker": "me",
+          "en": "Route everything through Emma's brand team, and copy me on anything that touches the science. Turnaround is usually about three business days.",
+          "ko": "모든 자료는 Emma의 브랜드팀을 통해 보내 주시고, 과학적 내용과 관련된 건은 저를 참조로 넣어 주세요. 처리 기간은 보통 영업일 기준 3일 정도입니다."
+        }
+      ],
+      "keyExpressions": [
+        {
+          "en": "the ground rules",
+          "ko": "기본 원칙/규칙"
+        },
+        {
+          "en": "it needs sign-off first",
+          "ko": "먼저 승인이 필요하다"
+        },
+        {
+          "en": "quoted exactly as written — no paraphrasing",
+          "ko": "적힌 그대로 인용하고 임의로 바꿔 쓰지 않기"
+        },
+        {
+          "en": "pull the product off the shelves",
+          "ko": "제품을 매대에서 내리다(판매 중단시키다)"
+        },
+        {
+          "en": "turnaround is about three business days",
+          "ko": "처리 기간은 영업일 기준 3일 정도입니다"
+        }
+      ]
+    },
+    {
+      "id": "quality-cert",
+      "categoryId": "quality",
+      "title": "해외 인증 절차 문의",
+      "order": 1,
+      "dialogue": [
+        {
+          "speaker": "them",
+          "en": "Thanks for reaching out, Yuna. I understand Vireo is preparing to launch a supplement in the Japanese market?",
+          "ko": "연락 주셔서 감사합니다, 유나 씨. 바이레오가 일본 시장에 보충제 출시를 준비 중이라고 들었는데요?"
+        },
+        {
+          "speaker": "me",
+          "en": "Yes, our probiotic supplement. We'd like to understand what it takes to register it as a Food with Function Claims.",
+          "ko": "네, 저희 프로바이오틱스 제품입니다. 기능성표시식품으로 등록하려면 무엇이 필요한지 알고 싶습니다."
+        },
+        {
+          "speaker": "them",
+          "en": "The FFC route is a notification system, not a pre-market approval — you file the scientific evidence for your claim with the Consumer Affairs Agency at least sixty days before launch.",
+          "ko": "기능성표시식품은 사전 승인이 아니라 신고제입니다 — 출시 최소 60일 전에 기능성 근거 자료를 소비자청에 제출하시면 됩니다."
+        },
+        {
+          "speaker": "me",
+          "en": "For claims substantiation, would our in-house clinical trial be acceptable, or do we need a systematic review of published studies?",
+          "ko": "기능성 입증과 관련해서, 저희 자체 임상시험으로도 충분한가요, 아니면 발표된 연구들에 대한 체계적 문헌고찰이 필요한가요?"
+        },
+        {
+          "speaker": "them",
+          "en": "Either works, but the systematic review is the more common route. The key is that the functional ingredient and the claim wording match the evidence exactly.",
+          "ko": "둘 다 가능하지만 체계적 문헌고찰 쪽이 더 일반적입니다. 핵심은 기능성 원료와 표시 문구가 근거 자료와 정확히 일치해야 한다는 점이에요."
+        },
+        {
+          "speaker": "me",
+          "en": "Understood. And on the manufacturing side — does our facility need a specific GMP certification to sell there?",
+          "ko": "알겠습니다. 제조 쪽은 어떤가요 — 현지 판매를 위해 저희 공장이 특정 GMP 인증을 받아야 하나요?"
+        },
+        {
+          "speaker": "them",
+          "en": "GMP isn't legally mandatory for FFC products, but in practice major retailers won't list you without it. I'd get your plant certified to a recognized standard before you file.",
+          "ko": "기능성표시식품에 GMP가 법적으로 의무는 아니지만, 실제로는 주요 유통사들이 GMP 없이는 입점을 안 시켜줍니다. 신고 전에 공인 기준으로 공장 인증을 받아 두시길 권합니다."
+        },
+        {
+          "speaker": "me",
+          "en": "That makes sense. Could you put together a gap assessment and a timeline with the estimated fees?",
+          "ko": "일리가 있네요. 갭 분석과 예상 비용이 포함된 일정표를 정리해 주실 수 있을까요?"
+        },
+        {
+          "speaker": "them",
+          "en": "Of course. I'll send over a proposal by the end of the week, along with a checklist of documents we'll need from your side.",
+          "ko": "물론입니다. 이번 주말까지 제안서와 함께 귀사에서 준비해 주실 서류 체크리스트를 보내드리겠습니다."
+        },
+        {
+          "speaker": "me",
+          "en": "Perfect. I'll start pulling the dossier materials together in the meantime. Thank you, Ms. Tanaka.",
+          "ko": "좋습니다. 그동안 저는 제출 자료를 모으기 시작하겠습니다. 감사합니다, 다나카 씨."
+        }
+      ],
+      "keyExpressions": [
+        {
+          "en": "what it takes to register it",
+          "ko": "등록하려면 무엇이 필요한지"
+        },
+        {
+          "en": "a notification system, not a pre-market approval",
+          "ko": "사전 승인이 아닌 신고제"
+        },
+        {
+          "en": "claims substantiation",
+          "ko": "기능성(표시·광고) 입증"
+        },
+        {
+          "en": "put together a gap assessment",
+          "ko": "갭 분석(미비점 진단)을 정리하다"
+        },
+        {
+          "en": "I'll send over a proposal",
+          "ko": "제안서를 보내드리겠습니다"
+        }
+      ]
+    },
+    {
+      "id": "quality-audit",
+      "categoryId": "quality",
+      "title": "고객사 품질 감사 대응",
+      "order": 2,
+      "dialogue": [
+        {
+          "speaker": "them",
+          "en": "Good morning. Before we start the walkthrough, could you give us a brief overview of your quality management system?",
+          "ko": "안녕하세요. 현장 투어를 시작하기 전에, 귀사의 품질경영시스템에 대해 간단히 설명해 주시겠어요?"
+        },
+        {
+          "speaker": "me",
+          "en": "Certainly. Our facility is GMP-certified, and we operate a documented QMS covering everything from raw-material receiving to final product release.",
+          "ko": "물론입니다. 저희 시설은 GMP 인증을 받았고, 원료 입고부터 완제품 출하 승인까지 전 과정을 문서화된 품질경영시스템으로 운영하고 있습니다."
+        },
+        {
+          "speaker": "them",
+          "en": "How do you handle deviations during production?",
+          "ko": "생산 중 일탈이 발생하면 어떻게 처리하시나요?"
+        },
+        {
+          "speaker": "me",
+          "en": "Every deviation is logged in our electronic system, investigated for root cause, and closed out through our CAPA process. I can pull up last quarter's records if you'd like.",
+          "ko": "모든 일탈은 전자 시스템에 기록하고, 근본 원인을 조사한 뒤 CAPA 절차를 통해 종결합니다. 원하시면 지난 분기 기록을 보여드릴 수 있습니다."
+        },
+        {
+          "speaker": "them",
+          "en": "Please do. We'd also like to see how you segregate quarantined materials from released stock.",
+          "ko": "네, 부탁드립니다. 그리고 보류(격리) 자재를 적합 판정된 재고와 어떻게 구분 보관하는지도 보고 싶습니다."
+        },
+        {
+          "speaker": "me",
+          "en": "Of course. Quarantined lots are held in a dedicated, access-controlled area and clearly labeled until QC gives the final disposition.",
+          "ko": "물론입니다. 격리 로트는 출입이 통제된 전용 구역에 보관하고, QC가 최종 판정을 내릴 때까지 명확하게 라벨을 부착해 둡니다."
+        },
+        {
+          "speaker": "them",
+          "en": "One more thing — is your environmental monitoring data for the filling room available for review?",
+          "ko": "한 가지 더요 — 충전실의 환경 모니터링 데이터도 열람할 수 있을까요?"
+        },
+        {
+          "speaker": "me",
+          "en": "Yes, it's all part of the batch documentation. Let's walk the production floor first, and I'll have those records ready for you in the meeting room afterward.",
+          "ko": "네, 모두 배치 문서에 포함되어 있습니다. 먼저 생산 현장을 둘러보시고, 이후 회의실에 해당 기록을 준비해 두겠습니다."
+        }
+      ],
+      "keyExpressions": [
+        {
+          "en": "give us a brief overview",
+          "ko": "간단히 개요를 설명해 주세요"
+        },
+        {
+          "en": "closed out through our CAPA process",
+          "ko": "CAPA(시정·예방조치) 절차를 통해 종결되다"
+        },
+        {
+          "en": "segregate quarantined materials from released stock",
+          "ko": "격리 자재를 적합 재고와 구분 보관하다"
+        },
+        {
+          "en": "the final disposition",
+          "ko": "최종 판정(처리 결정)"
+        },
+        {
+          "en": "I'll have those records ready",
+          "ko": "해당 기록을 준비해 두겠습니다"
+        }
+      ]
+    },
+    {
+      "id": "quality-coa",
+      "categoryId": "quality",
+      "title": "규격서·시험성적서 논의",
+      "order": 3,
+      "dialogue": [
+        {
+          "speaker": "them",
+          "en": "Yuna, we went through the COA for lot 2407-A, and a couple of items don't line up with the agreed specification sheet.",
+          "ko": "유나 씨, 2407-A 로트의 시험성적서를 검토했는데, 몇 가지 항목이 합의된 규격서와 맞지 않습니다."
+        },
+        {
+          "speaker": "me",
+          "en": "Thanks for flagging that. Which parameters are you seeing discrepancies on?",
+          "ko": "알려주셔서 감사합니다. 어떤 항목에서 차이가 보이시나요?"
+        },
+        {
+          "speaker": "them",
+          "en": "The heavy-metals section lists lead at a different limit than our spec, and the microbial counts are reported by a test method we don't recognize.",
+          "ko": "중금속 항목에서 납 기준치가 저희 규격과 다르고, 미생물 수치는 저희가 모르는 시험법으로 보고되어 있습니다."
+        },
+        {
+          "speaker": "me",
+          "en": "The lead limit on the COA reflects the revised spec we aligned on in March — it sounds like you may be working from an older revision. I'll resend the current version with the full revision history.",
+          "ko": "시험성적서의 납 기준은 3월에 합의한 개정 규격을 반영한 것입니다 — 이전 개정판을 보고 계신 것 같네요. 개정 이력 전체와 함께 최신본을 다시 보내드리겠습니다."
+        },
+        {
+          "speaker": "them",
+          "en": "That would help. And what about the microbial method?",
+          "ko": "그렇게 해주시면 좋겠네요. 그럼 미생물 시험법은요?"
+        },
+        {
+          "speaker": "me",
+          "en": "We recently switched contract labs, and they test to USP methods instead of our previous in-house procedure. The acceptance criteria are equivalent, but I'll attach the method validation summary for your records.",
+          "ko": "최근에 수탁 시험기관을 변경했는데, 기존 자체 시험법 대신 USP 시험법으로 시험합니다. 허용 기준은 동등하지만, 참고하실 수 있도록 시험법 밸리데이션 요약서를 첨부해 드리겠습니다."
+        },
+        {
+          "speaker": "them",
+          "en": "Great. Going forward, can every shipment come with the COA, the spec revision number, and the accredited-lab reports as one package?",
+          "ko": "좋습니다. 앞으로는 매 선적마다 시험성적서, 규격서 개정 번호, 공인기관 시험 보고서를 한 세트로 보내주실 수 있나요?"
+        },
+        {
+          "speaker": "me",
+          "en": "Absolutely. I'll standardize the document pack so nothing slips through the cracks on future lots.",
+          "ko": "물론입니다. 문서 패키지를 표준화해서 앞으로는 누락되는 것이 없도록 하겠습니다."
+        }
+      ],
+      "keyExpressions": [
+        {
+          "en": "don't line up with the agreed specification",
+          "ko": "합의된 규격과 일치하지 않다"
+        },
+        {
+          "en": "thanks for flagging that",
+          "ko": "짚어 주셔서(알려 주셔서) 감사합니다"
+        },
+        {
+          "en": "you may be working from an older revision",
+          "ko": "이전 개정판을 보고 계신 것 같습니다"
+        },
+        {
+          "en": "for your records",
+          "ko": "참고(보관)하실 수 있도록"
+        },
+        {
+          "en": "nothing slips through the cracks",
+          "ko": "누락되는 것이 없도록"
+        }
+      ]
+    },
+    {
+      "id": "quality-claim",
+      "categoryId": "quality",
+      "title": "품질 이슈·클레임 대응",
+      "order": 4,
+      "dialogue": [
+        {
+          "speaker": "them",
+          "en": "Yuna, I'm afraid we have a problem. Our warehouse found discolored tablets in three cartons from lot 2406-B, and we've put the entire shipment on hold.",
+          "ko": "유나 씨, 문제가 생긴 것 같습니다. 저희 창고에서 2406-B 로트의 세 카톤에서 변색된 정제를 발견해서, 해당 선적 전량을 보류 조치했습니다."
+        },
+        {
+          "speaker": "me",
+          "en": "I'm sorry to hear that, and I appreciate you containing the stock right away. Could you send us photos, the affected carton numbers, and a few samples for analysis?",
+          "ko": "유감입니다. 그리고 즉시 재고를 격리해 주셔서 감사합니다. 사진과 문제가 된 카톤 번호, 그리고 분석용 샘플 몇 개를 보내주시겠어요?"
+        },
+        {
+          "speaker": "them",
+          "en": "The samples will go out today. How quickly can you get back to us with an initial assessment?",
+          "ko": "샘플은 오늘 발송하겠습니다. 초기 평가 결과는 얼마나 빨리 받아볼 수 있을까요?"
+        },
+        {
+          "speaker": "me",
+          "en": "You'll have a preliminary investigation report within five business days. We've already pulled the retained samples and batch records for that lot.",
+          "ko": "영업일 기준 5일 이내에 예비 조사 보고서를 드리겠습니다. 해당 로트의 보관 검체와 배치 기록은 이미 확보해 두었습니다."
+        },
+        {
+          "speaker": "them",
+          "en": "And if it turns out to be a manufacturing issue on your end? We have retail orders waiting on this stock.",
+          "ko": "만약 귀사 제조 과정의 문제로 밝혀지면요? 이 재고를 기다리는 소매 주문들이 있습니다."
+        },
+        {
+          "speaker": "me",
+          "en": "If the nonconformance is confirmed on our side, we'll replace the affected quantity at our cost and expedite the shipment. Either way, you'll receive a full root-cause analysis with corrective actions.",
+          "ko": "저희 쪽 부적합으로 확인되면, 해당 수량을 저희 비용으로 교체하고 선적을 최대한 앞당기겠습니다. 어느 쪽이든 시정조치가 포함된 근본 원인 분석 보고서를 받아보시게 될 겁니다."
+        },
+        {
+          "speaker": "them",
+          "en": "Fair enough. We'd also want some assurance this won't recur in future lots.",
+          "ko": "알겠습니다. 향후 로트에서 재발하지 않는다는 보증도 필요합니다."
+        },
+        {
+          "speaker": "me",
+          "en": "Understood. The CAPA plan will include preventive measures, and I suggest we review the effectiveness checks together on our next quality call.",
+          "ko": "이해했습니다. CAPA 계획에 예방 조치를 포함할 것이고, 다음 품질 회의에서 유효성 확인 결과를 함께 검토하시길 제안드립니다."
+        }
+      ],
+      "keyExpressions": [
+        {
+          "en": "put the shipment on hold",
+          "ko": "선적(출하)을 보류하다"
+        },
+        {
+          "en": "containing the stock right away",
+          "ko": "즉시 재고를 격리(통제)하다"
+        },
+        {
+          "en": "a preliminary investigation report",
+          "ko": "예비 조사 보고서"
+        },
+        {
+          "en": "at our cost",
+          "ko": "저희 비용 부담으로"
+        },
+        {
+          "en": "root-cause analysis with corrective actions",
+          "ko": "시정조치를 포함한 근본 원인 분석"
+        }
+      ]
+    },
+    {
+      "id": "hr-interview",
+      "categoryId": "hr",
+      "title": "외국인 지원자 면접",
+      "order": 1,
+      "dialogue": [
+        {
+          "speaker": "them",
+          "en": "Thanks for having me. I've been following Vireo's work on functional ingredients for a while.",
+          "ko": "만나 뵙게 되어 감사합니다. 예전부터 Vireo의 기능성 소재 연구를 관심 있게 지켜봐 왔어요."
+        },
+        {
+          "speaker": "me",
+          "en": "Glad to hear it. Let's start with your background — walk me through a formulation project you led end to end.",
+          "ko": "반가운 말씀이네요. 배경부터 시작하죠 — 처음부터 끝까지 직접 이끄셨던 제형 프로젝트를 하나 설명해 주시겠어요?"
+        },
+        {
+          "speaker": "them",
+          "en": "Sure. I developed a heat-stable probiotic blend, from strain screening all the way to a scaled-up pilot batch.",
+          "ko": "네. 균주 스크리닝부터 파일럿 규모 생산까지, 열에 안정한 프로바이오틱스 블렌드를 개발했습니다."
+        },
+        {
+          "speaker": "me",
+          "en": "Impressive. What was the biggest technical hurdle, and how did you get around it?",
+          "ko": "인상적이네요. 가장 큰 기술적 난관은 무엇이었고, 어떻게 해결하셨나요?"
+        },
+        {
+          "speaker": "them",
+          "en": "Viability dropped during drying, so I switched to a microencapsulation step that protected the cells.",
+          "ko": "건조 과정에서 생균수가 떨어져서, 세포를 보호하는 미세캡슐화 공정으로 바꿨습니다."
+        },
+        {
+          "speaker": "me",
+          "en": "That's exactly the kind of problem-solving we need. How comfortable are you working across R&D and regulatory teams?",
+          "ko": "저희가 딱 필요로 하는 문제 해결 방식이네요. 연구개발과 규제 부서를 넘나들며 일하는 건 얼마나 익숙하신가요?"
+        },
+        {
+          "speaker": "them",
+          "en": "Very — I regularly prepared efficacy dossiers and sat in on claim reviews with our regulatory lead.",
+          "ko": "매우 익숙합니다 — 유효성 자료집을 자주 준비했고, 규제 담당자와 함께 표시·광고 문구 검토에도 참여했습니다."
+        },
+        {
+          "speaker": "me",
+          "en": "Great. Do you have any questions for me about the role or the lab?",
+          "ko": "좋습니다. 직무나 연구소에 대해 제게 궁금한 점 있으신가요?"
+        }
+      ],
+      "keyExpressions": [
+        {
+          "en": "walk me through",
+          "ko": "~을 처음부터 차근차근 설명해 주세요"
+        },
+        {
+          "en": "from screening all the way to a pilot batch",
+          "ko": "스크리닝부터 파일럿 생산까지 (전 과정)"
+        },
+        {
+          "en": "how did you get around it",
+          "ko": "어떻게 해결하셨나요/우회하셨나요"
+        },
+        {
+          "en": "how comfortable are you working across teams",
+          "ko": "여러 부서를 넘나들며 일하는 게 얼마나 익숙하신가요"
+        },
+        {
+          "en": "sat in on claim reviews",
+          "ko": "표시·광고 문구 검토에 참관/참여했다"
+        }
+      ]
+    },
+    {
+      "id": "hr-offer",
+      "categoryId": "hr",
+      "title": "채용 오퍼·조건 협의",
+      "order": 2,
+      "dialogue": [
+        {
+          "speaker": "them",
+          "en": "I was really glad to get your call. I'd love to hear the details of the offer.",
+          "ko": "연락 주셔서 정말 기뻤어요. 오퍼 세부 조건을 듣고 싶습니다."
+        },
+        {
+          "speaker": "me",
+          "en": "We'd like to bring you on as a senior formulation researcher, reporting directly to our lab director.",
+          "ko": "선임 제형 연구원으로 모시고 싶고, 연구소장에게 직접 보고하는 자리입니다."
+        },
+        {
+          "speaker": "them",
+          "en": "That sounds exciting. Can you give me a sense of the compensation package?",
+          "ko": "정말 매력적이네요. 보상 패키지가 어느 정도인지 알려 주실 수 있을까요?"
+        },
+        {
+          "speaker": "me",
+          "en": "The base is competitive for the market, plus a performance bonus and a relocation allowance to help you settle in.",
+          "ko": "기본급은 시장 대비 경쟁력 있는 수준이고, 성과급과 정착을 돕는 이주 지원비가 추가됩니다."
+        },
+        {
+          "speaker": "them",
+          "en": "The base looks solid. Is there any room to revisit the sign-on bonus?",
+          "ko": "기본급은 괜찮아 보이네요. 계약 보너스는 다시 조정할 여지가 있을까요?"
+        },
+        {
+          "speaker": "me",
+          "en": "There's some flexibility. If you can start within six weeks, I can push for a higher sign-on figure.",
+          "ko": "어느 정도 여지가 있습니다. 6주 안에 합류해 주실 수 있다면, 계약 보너스를 더 높이도록 제가 밀어보겠습니다."
+        },
+        {
+          "speaker": "them",
+          "en": "That's fair. What about visa sponsorship — will Vireo handle the paperwork?",
+          "ko": "합리적이네요. 비자 후원은요 — Vireo에서 서류 절차를 처리해 주시나요?"
+        },
+        {
+          "speaker": "me",
+          "en": "Absolutely. Our HR team will sponsor the work visa and guide you through every step.",
+          "ko": "물론입니다. 저희 인사팀이 취업 비자를 후원하고 모든 절차를 안내해 드릴 겁니다."
+        },
+        {
+          "speaker": "them",
+          "en": "Then I'm very inclined to accept. Could you send the written offer so I can review the terms?",
+          "ko": "그렇다면 수락 쪽으로 많이 기울었습니다. 조건을 검토할 수 있도록 서면 오퍼를 보내 주시겠어요?"
+        },
+        {
+          "speaker": "me",
+          "en": "I'll email the formal letter today. Take your time, and let's talk once you've looked it over.",
+          "ko": "오늘 정식 오퍼레터를 이메일로 보내드리겠습니다. 천천히 보시고, 검토 후에 다시 이야기하시죠."
+        }
+      ],
+      "keyExpressions": [
+        {
+          "en": "bring you on as",
+          "ko": "~로 채용하다/모시다"
+        },
+        {
+          "en": "give me a sense of the compensation package",
+          "ko": "보상 패키지가 어느 정도인지 알려 주세요"
+        },
+        {
+          "en": "room to revisit the sign-on bonus",
+          "ko": "계약(입사) 보너스를 다시 조정할 여지"
+        },
+        {
+          "en": "I can push for a higher figure",
+          "ko": "제가 더 높은 금액을 밀어보겠습니다/관철해 보겠습니다"
+        },
+        {
+          "en": "I'm very inclined to accept",
+          "ko": "수락 쪽으로 많이 기울었습니다"
+        }
+      ]
+    },
+    {
+      "id": "hr-review",
+      "categoryId": "hr",
+      "title": "성과 면담·피드백",
+      "order": 3,
+      "dialogue": [
+        {
+          "speaker": "them",
+          "en": "Thanks for making time. I've been a bit anxious about how this half went.",
+          "ko": "시간 내주셔서 감사해요. 이번 반기가 어땠는지 조금 마음이 쓰였거든요."
+        },
+        {
+          "speaker": "me",
+          "en": "No need to be — overall it's been a strong six months. Let's talk through the highlights first.",
+          "ko": "그러실 필요 없어요 — 전반적으로 아주 탄탄한 반년이었습니다. 먼저 잘한 부분부터 짚어보죠."
+        },
+        {
+          "speaker": "them",
+          "en": "I appreciate that. The stability testing project took most of my energy.",
+          "ko": "감사합니다. 안정성 시험 프로젝트에 에너지를 가장 많이 쏟았어요."
+        },
+        {
+          "speaker": "me",
+          "en": "And it showed. You delivered clean data ahead of schedule, and the regulatory team relied on it.",
+          "ko": "그게 티가 났어요. 깔끔한 데이터를 일정보다 앞서 냈고, 규제팀이 그 데이터에 의존했죠."
+        },
+        {
+          "speaker": "them",
+          "en": "That means a lot. Where do you think I have the most room to grow?",
+          "ko": "정말 큰 힘이 되네요. 제가 어느 부분에서 가장 성장할 여지가 있다고 보세요?"
+        },
+        {
+          "speaker": "me",
+          "en": "Honestly, on delegation. You tend to take everything on yourself instead of leaning on the junior researchers.",
+          "ko": "솔직히 말하면 업무 위임입니다. 후배 연구원들에게 맡기기보다 모든 걸 혼자 떠안는 경향이 있어요."
+        },
+        {
+          "speaker": "them",
+          "en": "That's fair — I do struggle to hand things off. How would you suggest I start?",
+          "ko": "맞는 말씀이에요 — 일을 넘기는 걸 어려워하긴 합니다. 어떻게 시작하면 좋을까요?"
+        },
+        {
+          "speaker": "me",
+          "en": "Pick one workstream next quarter and own it as a mentor, not a doer. Let's set that as a concrete goal.",
+          "ko": "다음 분기에 업무 하나를 골라서, 직접 하는 사람이 아니라 멘토로서 맡아 보세요. 그걸 구체적인 목표로 정하죠."
+        },
+        {
+          "speaker": "them",
+          "en": "I like that framing. Let's put it in writing so I can hold myself to it.",
+          "ko": "그 접근 방식 마음에 들어요. 스스로 지킬 수 있도록 문서로 남기죠."
+        }
+      ],
+      "keyExpressions": [
+        {
+          "en": "let's talk through the highlights",
+          "ko": "잘한 부분(성과)을 짚어보죠"
+        },
+        {
+          "en": "it showed",
+          "ko": "그게 (성과로) 드러났어요/티가 났어요"
+        },
+        {
+          "en": "room to grow",
+          "ko": "성장할 여지"
+        },
+        {
+          "en": "you take everything on yourself",
+          "ko": "모든 걸 혼자 떠안다"
+        },
+        {
+          "en": "own it as a mentor, not a doer",
+          "ko": "직접 하는 사람이 아니라 멘토로서 맡다"
+        }
+      ]
+    },
+    {
+      "id": "admin-vendor",
+      "categoryId": "admin",
+      "title": "사무·실험 비품 공급업체 협의",
+      "order": 1,
+      "dialogue": [
+        {
+          "speaker": "them",
+          "en": "Thanks for reaching out. I understand you're looking to reorder lab consumables — pipette tips, nitrile gloves, and centrifuge tubes, correct?",
+          "ko": "연락 주셔서 감사합니다. 실험 소모품 재주문을 원하신다고 들었는데요 — 피펫 팁, 니트릴 장갑, 원심분리 튜브 맞으시죠?"
+        },
+        {
+          "speaker": "me",
+          "en": "That's right. We're placing a bulk order this quarter, so I'd like to discuss volume pricing before we finalize anything.",
+          "ko": "맞습니다. 이번 분기에 대량 주문을 넣을 예정이라, 확정하기 전에 물량 할인 가격을 먼저 논의하고 싶습니다."
+        },
+        {
+          "speaker": "them",
+          "en": "For orders above two hundred cases, we can offer an eight percent discount off the list price. The MOQ per item still applies, though.",
+          "ko": "200케이스 이상 주문 시 정가에서 8% 할인해 드릴 수 있습니다. 다만 품목별 최소 주문 수량은 그대로 적용됩니다."
+        },
+        {
+          "speaker": "me",
+          "en": "Eight percent is a bit below what we had in mind. Your competitor quoted us ten. Could you match that if we commit to a twelve-month supply agreement?",
+          "ko": "8%는 저희가 생각한 것보다 조금 낮네요. 경쟁사는 10%를 제시했습니다. 12개월 공급 계약을 약속드리면 그 수준에 맞춰 주실 수 있을까요?"
+        },
+        {
+          "speaker": "them",
+          "en": "With an annual agreement on the table, I can take that to my manager. I'm fairly confident we can meet you at ten percent, plus free shipping on standing orders.",
+          "ko": "연간 계약이 조건이라면 매니저에게 보고해 보겠습니다. 10%에 맞추고 정기 주문 무료 배송까지는 가능할 것 같습니다."
+        },
+        {
+          "speaker": "me",
+          "en": "That works for us. One more thing — the gloves need to arrive by the end of the month. What's your current lead time?",
+          "ko": "그 정도면 좋습니다. 한 가지 더요 — 장갑은 이달 말까지 도착해야 하는데, 현재 납기가 어떻게 되나요?"
+        },
+        {
+          "speaker": "them",
+          "en": "Gloves are in stock, so five business days door to door. The centrifuge tubes are on backorder, but we expect them within three weeks.",
+          "ko": "장갑은 재고가 있어서 문 앞까지 영업일 기준 5일이면 됩니다. 원심분리 튜브는 재고 소진 상태인데, 3주 안에는 입고될 예정입니다."
+        },
+        {
+          "speaker": "me",
+          "en": "Understood. Please send over the revised quote with the payment terms, and I'll route it through our purchasing team for approval.",
+          "ko": "알겠습니다. 결제 조건을 포함한 수정 견적서를 보내 주시면, 구매팀 승인 절차에 올리겠습니다."
+        }
+      ],
+      "keyExpressions": [
+        {
+          "en": "volume pricing",
+          "ko": "물량(대량 구매) 할인 가격"
+        },
+        {
+          "en": "Could you match that?",
+          "ko": "그 조건에 맞춰 주실 수 있나요?"
+        },
+        {
+          "en": "What's your current lead time?",
+          "ko": "현재 납기(리드타임)가 어떻게 되나요?"
+        },
+        {
+          "en": "on backorder",
+          "ko": "재고 소진으로 입고 대기 중인"
+        },
+        {
+          "en": "send over the revised quote",
+          "ko": "수정된 견적서를 보내 주세요"
+        }
+      ]
+    },
+    {
+      "id": "admin-travel",
+      "categoryId": "admin",
+      "title": "출장 준비·예약 요청",
+      "order": 2,
+      "dialogue": [
+        {
+          "speaker": "them",
+          "en": "Hi, this is Corporate Travel. I got your request form — a trip to Frankfurt for a supplier visit, is that right?",
+          "ko": "안녕하세요, 출장 담당팀입니다. 신청서 받았습니다 — 공급업체 방문차 프랑크푸르트 출장 건 맞으시죠?"
+        },
+        {
+          "speaker": "me",
+          "en": "Yes, I'm visiting our raw-material supplier from the twenty-third to the twenty-seventh. I'd prefer a direct flight out of Incheon if possible.",
+          "ko": "네, 23일부터 27일까지 원료 공급업체를 방문합니다. 가능하면 인천 출발 직항으로 부탁드립니다."
+        },
+        {
+          "speaker": "them",
+          "en": "There's a direct flight departing at ten a.m. — that lands around three in the afternoon local time. Would that suit your schedule?",
+          "ko": "오전 10시 출발 직항이 있는데, 현지 시각 오후 3시쯤 도착합니다. 일정에 괜찮으실까요?"
+        },
+        {
+          "speaker": "me",
+          "en": "That works — my first meeting isn't until the following morning. For the hotel, could you book somewhere within walking distance of their office in the Westend district?",
+          "ko": "좋습니다 — 첫 미팅이 다음 날 아침이라서요. 호텔은 베스트엔트 지역에 있는 그쪽 사무실에서 도보 거리인 곳으로 예약해 주실 수 있나요?"
+        },
+        {
+          "speaker": "them",
+          "en": "Sure. There's a business hotel two blocks away that's within the company's nightly rate cap. Do you need a rental car or airport transfers?",
+          "ko": "네. 두 블록 거리에 회사 숙박비 상한 이내인 비즈니스호텔이 있습니다. 렌터카나 공항 픽업이 필요하신가요?"
+        },
+        {
+          "speaker": "me",
+          "en": "Just an airport pickup on arrival, please — I'll use the train the rest of the time. Also, does the flight fare allow changes? The supplier may push our last meeting back a day.",
+          "ko": "도착할 때 공항 픽업만 부탁드립니다 — 나머지는 기차를 이용할게요. 그리고 항공권이 변경 가능한 요금인가요? 공급업체 쪽에서 마지막 미팅을 하루 미룰 수도 있어서요."
+        },
+        {
+          "speaker": "them",
+          "en": "I'll book a flexible fare so you can change the return date for a small fee. I'll send the full itinerary today — please double-check your passport details before I ticket it.",
+          "ko": "약간의 수수료로 귀국일을 바꿀 수 있는 변경 가능 요금으로 예약하겠습니다. 오늘 전체 일정표를 보내 드릴 테니, 발권 전에 여권 정보를 다시 확인해 주세요."
+        },
+        {
+          "speaker": "me",
+          "en": "Will do. And could you note that I'll be expensing meals on the corporate card? I want to keep the reimbursement paperwork simple.",
+          "ko": "그럴게요. 그리고 식비는 법인카드로 처리한다고 기재해 주시겠어요? 경비 정산 서류를 간단하게 하고 싶어서요."
+        }
+      ],
+      "keyExpressions": [
+        {
+          "en": "Would that suit your schedule?",
+          "ko": "그 시간이 일정에 맞으실까요?"
+        },
+        {
+          "en": "within walking distance of ~",
+          "ko": "~에서 도보 거리 이내에"
+        },
+        {
+          "en": "does the fare allow changes?",
+          "ko": "변경 가능한 요금인가요?"
+        },
+        {
+          "en": "I'll send the full itinerary",
+          "ko": "전체 일정표를 보내 드리겠습니다"
+        },
+        {
+          "en": "expense it on the corporate card",
+          "ko": "법인카드로 경비 처리하다"
+        }
+      ]
+    },
+    {
+      "id": "admin-facility",
+      "categoryId": "admin",
+      "title": "시설·총무 이슈 처리",
+      "order": 3,
+      "dialogue": [
+        {
+          "speaker": "them",
+          "en": "Facilities desk, how can I help you today?",
+          "ko": "시설 관리팀입니다. 무엇을 도와드릴까요?"
+        },
+        {
+          "speaker": "me",
+          "en": "Hi, I'm calling from the R&D center, Lab 3. The air conditioning has been acting up since this morning — the room is running about five degrees above the setpoint.",
+          "ko": "안녕하세요, R&D센터 3번 실험실인데요. 오늘 아침부터 에어컨이 말썽입니다 — 실내 온도가 설정값보다 5도 정도 높게 유지되고 있어요."
+        },
+        {
+          "speaker": "them",
+          "en": "I see. Is this affecting any equipment or materials, or is it mainly a comfort issue?",
+          "ko": "그렇군요. 장비나 자재에 영향을 주고 있나요, 아니면 주로 쾌적함의 문제인가요?"
+        },
+        {
+          "speaker": "me",
+          "en": "It's more than comfort — we store temperature-sensitive samples in that room, and our stability chambers are working overtime to compensate. I'd call it urgent.",
+          "ko": "쾌적함 문제 이상입니다 — 그 방에 온도에 민감한 시료를 보관하고 있고, 안정성 챔버가 이를 보완하느라 무리해서 돌아가고 있어요. 긴급 건이라고 봐야 할 것 같습니다."
+        },
+        {
+          "speaker": "them",
+          "en": "Understood. I'll flag it as high priority and dispatch a technician within the hour. Can someone give them access to the lab?",
+          "ko": "알겠습니다. 높은 우선순위로 등록하고 한 시간 안에 기사를 보내겠습니다. 실험실 출입을 도와주실 분이 계신가요?"
+        },
+        {
+          "speaker": "me",
+          "en": "Yes, I'll be here all afternoon — just have them check in at the front desk and ask for Yuna. They'll need a visitor badge for the restricted area.",
+          "ko": "네, 제가 오후 내내 있을 겁니다 — 안내 데스크에서 유나를 찾아 달라고 해 주세요. 제한 구역이라 방문자 출입증이 필요할 거예요."
+        },
+        {
+          "speaker": "them",
+          "en": "Noted. In the meantime, is there anything you need from us — portable cooling units, or a temporary storage arrangement?",
+          "ko": "확인했습니다. 그동안 저희가 지원할 게 있을까요 — 이동식 냉방기라든지, 임시 보관 조치라든지요?"
+        },
+        {
+          "speaker": "me",
+          "en": "A portable unit would be a big help as a stopgap. And could you send me the ticket number? I need to document the temperature excursion for our quality records.",
+          "ko": "임시방편으로 이동식 냉방기가 있으면 큰 도움이 되겠습니다. 그리고 접수 번호를 보내 주시겠어요? 품질 기록용으로 온도 이탈 내역을 문서화해야 해서요."
+        },
+        {
+          "speaker": "them",
+          "en": "Of course — the ticket number is on its way to your email, and I'll follow up once the repair is confirmed complete.",
+          "ko": "물론이죠 — 접수 번호를 이메일로 보내 드렸고, 수리 완료가 확인되면 다시 연락드리겠습니다."
+        },
+        {
+          "speaker": "me",
+          "en": "Perfect, thanks for the quick turnaround. I'll confirm on our end once the room is back within range.",
+          "ko": "좋습니다, 빠른 처리 감사합니다. 실내 온도가 정상 범위로 돌아오면 저희 쪽에서도 확인해 드릴게요."
+        }
+      ],
+      "keyExpressions": [
+        {
+          "en": "the air conditioning has been acting up",
+          "ko": "에어컨이 말썽을 부리고 있다"
+        },
+        {
+          "en": "I'd call it urgent",
+          "ko": "긴급한 건이라고 봐야 합니다"
+        },
+        {
+          "en": "as a stopgap",
+          "ko": "임시방편으로"
+        },
+        {
+          "en": "thanks for the quick turnaround",
+          "ko": "빠른 처리 감사합니다"
+        }
+      ]
+    },
+    {
+      "id": "pr-press",
+      "categoryId": "pr",
+      "title": "보도자료 관련 기자 응대",
+      "order": 1,
+      "dialogue": [
+        {
+          "speaker": "them",
+          "en": "Thanks for taking my call. I'm writing a piece on your press release about the new probiotic strain — could you walk me through what's actually new here?",
+          "ko": "전화 받아 주셔서 감사합니다. 새 프로바이오틱스 균주 보도자료 관련 기사를 쓰고 있는데요 — 실제로 뭐가 새로운 건지 설명해 주실 수 있을까요?"
+        },
+        {
+          "speaker": "me",
+          "en": "Of course. The strain itself was isolated from traditional fermented foods, but what's new is that we've demonstrated it survives stomach acid and reaches the gut in a viable state — that's been the industry's biggest hurdle.",
+          "ko": "물론이죠. 균주 자체는 전통 발효식품에서 분리한 것이지만, 새로운 점은 위산에서 살아남아 장까지 생존한 상태로 도달한다는 것을 입증했다는 겁니다 — 그게 업계의 가장 큰 난제였거든요."
+        },
+        {
+          "speaker": "them",
+          "en": "The release mentions a human clinical trial. How solid is that data — sample size, duration?",
+          "ko": "보도자료에 인체적용시험이 언급돼 있던데요. 그 데이터가 얼마나 탄탄한가요 — 표본 크기나 기간은요?"
+        },
+        {
+          "speaker": "me",
+          "en": "It was a randomized, placebo-controlled study with 120 participants over 12 weeks, run by an independent clinical center. The results were statistically significant on the primary endpoint.",
+          "ko": "독립적인 임상센터에서 진행한 무작위 위약 대조 시험으로, 참가자 120명, 12주간 진행됐습니다. 1차 평가변수에서 통계적으로 유의미한 결과가 나왔고요."
+        },
+        {
+          "speaker": "them",
+          "en": "Can I quote you as saying this product treats digestive disorders?",
+          "ko": "이 제품이 소화기 질환을 치료한다고 인용해도 될까요?"
+        },
+        {
+          "speaker": "me",
+          "en": "I'd ask you not to phrase it that way — it's a health functional food, not a drug, so we can't make treatment claims. What the data supports is that it helps maintain a healthy gut microbiome.",
+          "ko": "그렇게 표현하지는 말아 주셨으면 합니다 — 이건 건강기능식품이지 의약품이 아니라서 치료 효능을 주장할 수 없거든요. 데이터가 뒷받침하는 것은 건강한 장내 미생물 환경 유지에 도움을 준다는 점입니다."
+        },
+        {
+          "speaker": "them",
+          "en": "Fair enough. Could you send me the study abstract so I can reference it accurately?",
+          "ko": "알겠습니다. 정확하게 인용할 수 있도록 연구 초록을 보내주실 수 있나요?"
+        },
+        {
+          "speaker": "me",
+          "en": "Happy to. I'll email it today, along with a plain-language summary. And feel free to run any technical wording by me before you publish — I'd rather you double-check than guess.",
+          "ko": "기꺼이요. 오늘 이메일로 보내드리고, 쉽게 풀어 쓴 요약본도 함께 드릴게요. 기사 내기 전에 기술적인 표현은 언제든 저한테 확인하셔도 됩니다 — 추측하시는 것보다 재확인하시는 게 낫죠."
+        }
+      ],
+      "keyExpressions": [
+        {
+          "en": "could you walk me through ...",
+          "ko": "~을 차근차근 설명해 주시겠어요"
+        },
+        {
+          "en": "we can't make treatment claims",
+          "ko": "치료 효능을 주장할 수 없습니다"
+        },
+        {
+          "en": "what the data supports is ...",
+          "ko": "데이터가 뒷받침하는 것은 ~입니다"
+        },
+        {
+          "en": "run any technical wording by me",
+          "ko": "기술적인 표현은 저에게 확인받으세요"
+        },
+        {
+          "en": "a plain-language summary",
+          "ko": "쉽게 풀어 쓴 요약본"
+        }
+      ]
+    },
+    {
+      "id": "pr-mediareq",
+      "categoryId": "pr",
+      "title": "언론 인터뷰 요청 조율",
+      "order": 2,
+      "dialogue": [
+        {
+          "speaker": "them",
+          "en": "Yuna, we've had an interview request from a global health magazine. They want an R&D voice on our anti-aging ingredient — would you be up for it?",
+          "ko": "유나 씨, 글로벌 건강 잡지에서 인터뷰 요청이 왔어요. 우리 안티에이징 원료에 대해 연구개발 쪽 목소리를 원한다는데 — 해보실 의향 있으세요?"
+        },
+        {
+          "speaker": "me",
+          "en": "I'm open to it, but I'd like to see the questions in advance. Do we know the angle they're going for?",
+          "ko": "괜찮습니다만, 질문지를 미리 봤으면 해요. 어떤 방향으로 기사를 쓰려는지 알 수 있을까요?"
+        },
+        {
+          "speaker": "them",
+          "en": "They've shared a rough outline — mostly the science behind the ingredient and where the industry is heading. Nothing on financials or sales figures.",
+          "ko": "대략적인 개요는 공유해 줬어요 — 주로 원료의 과학적 배경과 업계 전망에 관한 내용이고요. 재무나 매출 관련 질문은 없습니다."
+        },
+        {
+          "speaker": "me",
+          "en": "That's comfortable territory for me. One thing, though — some of our clinical data is still under review for publication, so I'll need to keep that part off the record.",
+          "ko": "그 정도면 제가 편하게 다룰 수 있는 영역이네요. 다만 한 가지 — 임상 데이터 일부가 아직 논문 심사 중이라, 그 부분은 비공개로 해야 합니다."
+        },
+        {
+          "speaker": "them",
+          "en": "Noted. I'll flag that to the journalist beforehand and set the ground rules. They're proposing a 30-minute video call next Thursday — does that work for you?",
+          "ko": "알겠습니다. 사전에 기자에게 그 부분을 알리고 기본 원칙을 정해둘게요. 다음 주 목요일에 30분 화상 통화를 제안했는데 — 괜찮으세요?"
+        },
+        {
+          "speaker": "me",
+          "en": "Thursday afternoon works. Could we do a quick prep session the day before? I want to align on key messages and how to handle anything sensitive.",
+          "ko": "목요일 오후 괜찮습니다. 전날 간단히 사전 준비 미팅을 할 수 있을까요? 핵심 메시지와 민감한 질문 대응 방식을 맞춰두고 싶어서요."
+        },
+        {
+          "speaker": "them",
+          "en": "Absolutely — I'll send a briefing pack with talking points and likely follow-up questions. And we'll request quote approval before the piece goes out.",
+          "ko": "물론이죠 — 핵심 발언 포인트와 예상 추가 질문을 담은 브리핑 자료를 보내드릴게요. 그리고 기사가 나가기 전에 인용문 확인 절차도 요청하겠습니다."
+        },
+        {
+          "speaker": "me",
+          "en": "Perfect. As long as I can review my quotes for technical accuracy, I'm all set.",
+          "ko": "완벽하네요. 제 인용문의 기술적 정확성만 검토할 수 있다면 준비 끝입니다."
+        }
+      ],
+      "keyExpressions": [
+        {
+          "en": "would you be up for it?",
+          "ko": "해보실 의향 있으세요?"
+        },
+        {
+          "en": "the angle they're going for",
+          "ko": "그들이 잡으려는 기사 방향/논조"
+        },
+        {
+          "en": "keep that part off the record",
+          "ko": "그 부분은 비공개(오프더레코드)로 하다"
+        },
+        {
+          "en": "set the ground rules",
+          "ko": "기본 원칙을 정하다"
+        },
+        {
+          "en": "align on key messages",
+          "ko": "핵심 메시지를 맞추다(사전 조율하다)"
+        }
+      ]
+    },
+    {
+      "id": "pr-issue",
+      "categoryId": "pr",
+      "title": "이슈 대응 커뮤니케이션",
+      "order": 3,
+      "dialogue": [
+        {
+          "speaker": "them",
+          "en": "Yuna, we have a situation. An online outlet is claiming our collagen supplement contains heavy metals above the legal limit. It's starting to spread on social media.",
+          "ko": "유나 씨, 문제가 생겼어요. 한 온라인 매체에서 우리 콜라겐 제품에 중금속이 법적 기준치를 초과해 들어 있다고 주장하고 있어요. 소셜미디어에서 퍼지기 시작했고요."
+        },
+        {
+          "speaker": "me",
+          "en": "Let's not panic — let me pull the facts first. Every production lot is tested for heavy metals, and I can retrieve the certificates of analysis within the hour.",
+          "ko": "당황하지 말죠 — 우선 사실관계부터 확인할게요. 모든 생산 로트는 중금속 검사를 거치고, 한 시간 안에 시험성적서(COA)를 찾아드릴 수 있습니다."
+        },
+        {
+          "speaker": "them",
+          "en": "Good. Do you know what their claim is based on? They cite a 'third-party lab test' but don't name the lab.",
+          "ko": "좋아요. 그쪽 주장의 근거가 뭔지 아세요? '제3자 실험실 검사'를 인용하는데 실험실 이름은 밝히지 않았어요."
+        },
+        {
+          "speaker": "me",
+          "en": "That's a red flag in itself. Without the lab name, methodology, or lot number, the result can't be verified. Our own data shows every batch well below the regulatory threshold.",
+          "ko": "그것 자체가 의심스러운 신호죠. 실험실 이름, 시험 방법, 로트 번호가 없으면 그 결과는 검증이 불가능합니다. 우리 자체 데이터로는 모든 배치가 법적 기준치를 크게 밑돌고 있어요."
+        },
+        {
+          "speaker": "them",
+          "en": "I want to issue a statement today. Can you help me draft the technical part so we're accurate but not overly defensive?",
+          "ko": "오늘 안에 입장문을 내고 싶어요. 정확하면서도 지나치게 방어적으로 들리지 않게 기술적인 부분 작성을 도와주실 수 있나요?"
+        },
+        {
+          "speaker": "me",
+          "en": "Sure. I'd lead with the facts: all lots are tested by an accredited lab, results are consistently within limits, and we'll commission an additional independent test to be transparent.",
+          "ko": "그럼요. 사실부터 앞세우는 게 좋겠어요. 모든 로트는 공인 실험실에서 검사하고, 결과는 일관되게 기준치 이내이며, 투명성을 위해 추가 독립 검사도 의뢰하겠다는 내용으로요."
+        },
+        {
+          "speaker": "them",
+          "en": "The independent re-test is a strong move. If a reporter calls you directly, how will you handle it?",
+          "ko": "독립적인 재검사는 강력한 카드네요. 기자가 유나 씨에게 직접 전화하면 어떻게 대응하실 거예요?"
+        },
+        {
+          "speaker": "me",
+          "en": "I'll stick to the verified facts and our approved statement, and route anything speculative back to your team. We speak with one voice on this.",
+          "ko": "검증된 사실과 승인된 입장문 안에서만 말하고, 추측성 질문은 전부 홍보팀으로 넘기겠습니다. 이 건에 대해서는 한목소리로 대응해야죠."
+        },
+        {
+          "speaker": "them",
+          "en": "Exactly what I needed to hear. Send me the COAs and your draft paragraph by 3 p.m., and we'll get the statement out before the evening news cycle.",
+          "ko": "딱 제가 듣고 싶었던 말이에요. 오후 3시까지 시험성적서와 초안 문단을 보내주시면, 저녁 뉴스 사이클 전에 입장문을 내보내죠."
+        },
+        {
+          "speaker": "me",
+          "en": "On it. I'll also prepare a one-page Q&A on our testing process in case follow-up questions come in.",
+          "ko": "바로 하겠습니다. 후속 질문에 대비해서 우리 검사 절차에 대한 한 장짜리 Q&A도 준비해 둘게요."
+        }
+      ],
+      "keyExpressions": [
+        {
+          "en": "let me pull the facts first",
+          "ko": "우선 사실관계부터 확인하겠습니다"
+        },
+        {
+          "en": "certificates of analysis (COA)",
+          "ko": "시험성적서"
+        },
+        {
+          "en": "well below the regulatory threshold",
+          "ko": "법적 기준치를 크게 밑도는"
+        },
+        {
+          "en": "accurate but not overly defensive",
+          "ko": "정확하되 지나치게 방어적이지 않게"
+        },
+        {
+          "en": "we speak with one voice",
+          "ko": "한목소리로 대응하다(메시지를 통일하다)"
+        }
+      ]
+    },
+    {
+      "id": "patent-idea",
+      "categoryId": "patent",
+      "title": "발명 아이디어·선행기술 논의",
+      "order": 1,
+      "dialogue": [
+        {
+          "speaker": "them",
+          "en": "So, walk me through the invention. What's the core idea you think is patentable?",
+          "ko": "그럼 발명을 설명해 주세요. 특허받을 수 있다고 보시는 핵심 아이디어가 뭔가요?"
+        },
+        {
+          "speaker": "me",
+          "en": "We've developed a coating that keeps a probiotic strain stable through stomach acid, so far more of it survives to the gut.",
+          "ko": "저희가 프로바이오틱 균주를 위산에서 안정적으로 보호하는 코팅을 개발했는데, 훨씬 더 많은 균이 장까지 살아남습니다."
+        },
+        {
+          "speaker": "them",
+          "en": "Encapsulation itself is a crowded field. What's genuinely new here compared to what's already out there?",
+          "ko": "캡슐화 자체는 이미 경쟁이 치열한 분야예요. 기존에 나와 있는 것과 비교해 정말 새로운 점이 뭔가요?"
+        },
+        {
+          "speaker": "me",
+          "en": "The novelty is the dual-layer material and the specific ratio — it dissolves at a controlled pH rather than a fixed time.",
+          "ko": "신규성은 이중층 소재와 특정 배합비에 있습니다 — 정해진 시간이 아니라 특정 pH에서 조절되며 녹거든요."
+        },
+        {
+          "speaker": "them",
+          "en": "Before we draft anything, I'd run a prior-art search to check novelty and inventive step. Do you have any publications of your own?",
+          "ko": "초안을 쓰기 전에 신규성과 진보성을 확인하려면 선행기술 조사를 돌려봐야 합니다. 혹시 본인이 발표한 자료가 있나요?"
+        },
+        {
+          "speaker": "me",
+          "en": "We presented preliminary data at a conference poster last month — could that count as a disclosure against us?",
+          "ko": "지난달 학회 포스터에서 예비 데이터를 발표했는데 — 그게 저희에게 불리한 공개로 잡힐 수 있나요?"
+        },
+        {
+          "speaker": "them",
+          "en": "It could start the clock, so we should file quickly. Let's document the conception date and keep your lab notebooks tight.",
+          "ko": "그게 기한을 시작시킬 수 있으니 빨리 출원하는 게 좋겠습니다. 착상 시점을 문서로 남기고 실험 노트를 철저히 관리하죠."
+        },
+        {
+          "speaker": "me",
+          "en": "Understood. I'll pull together the invention disclosure with the data and the closest references I'm aware of.",
+          "ko": "알겠습니다. 데이터와 제가 아는 가장 가까운 선행문헌을 정리해서 발명 신고서를 준비하겠습니다."
+        }
+      ],
+      "keyExpressions": [
+        {
+          "en": "walk me through the invention",
+          "ko": "발명을 (차근차근) 설명해 주세요"
+        },
+        {
+          "en": "prior-art search",
+          "ko": "선행기술 조사"
+        },
+        {
+          "en": "novelty and inventive step",
+          "ko": "신규성과 진보성"
+        },
+        {
+          "en": "start the clock",
+          "ko": "(공개로 인해) 기한이 시작되다"
+        },
+        {
+          "en": "invention disclosure",
+          "ko": "발명 신고서"
+        }
+      ]
+    },
+    {
+      "id": "patent-draft",
+      "categoryId": "patent",
+      "title": "명세서 초안 검토",
+      "order": 2,
+      "dialogue": [
+        {
+          "speaker": "them",
+          "en": "I've drafted the specification and claims. Let's go through claim 1 first — it's the broadest independent claim.",
+          "ko": "명세서와 청구항 초안을 작성했습니다. 먼저 청구항 1을 보죠 — 가장 넓은 독립항입니다."
+        },
+        {
+          "speaker": "me",
+          "en": "Claim 1 reads well, but 'a natural polymer' feels too narrow — we also tested a synthetic blend that worked.",
+          "ko": "청구항 1은 잘 읽히는데, '천연 고분자'는 너무 좁은 것 같아요 — 효과가 있었던 합성 혼합물도 시험했거든요."
+        },
+        {
+          "speaker": "them",
+          "en": "Good catch. I'll broaden it to 'a pH-responsive polymer' and add the synthetic examples as fallback in the dependent claims.",
+          "ko": "좋은 지적입니다. 'pH 반응성 고분자'로 넓히고, 합성 예시는 종속항에 대비책으로 추가하겠습니다."
+        },
+        {
+          "speaker": "me",
+          "en": "The specification only lists one working example. Should we add more to support the broader scope?",
+          "ko": "명세서에 실시예가 하나뿐인데, 넓은 권리범위를 뒷받침하려면 더 넣는 게 좋을까요?"
+        },
+        {
+          "speaker": "them",
+          "en": "Yes — examiners often reject broad claims for lack of support, so more examples strengthen our enablement.",
+          "ko": "네 — 심사관이 뒷받침 부족을 이유로 넓은 청구항을 거절하는 경우가 많아서, 실시예가 많으면 실시가능성이 강화됩니다."
+        },
+        {
+          "speaker": "me",
+          "en": "I can add two more with the ratio ranges. One question — is the term 'controlled release' defined clearly enough?",
+          "ko": "배합비 범위를 넣어 두 개 더 추가할 수 있습니다. 한 가지요 — '조절 방출'이라는 용어가 충분히 명확하게 정의돼 있나요?"
+        },
+        {
+          "speaker": "them",
+          "en": "Let's add a definition in the specification so it can't be read too narrowly during prosecution.",
+          "ko": "심사 과정에서 너무 좁게 해석되지 않도록 명세서에 정의를 추가합시다."
+        },
+        {
+          "speaker": "me",
+          "en": "Sounds good. I'll mark up the examples and send it back to you by Thursday.",
+          "ko": "좋습니다. 실시예를 표시해서 목요일까지 다시 보내드리겠습니다."
+        }
+      ],
+      "keyExpressions": [
+        {
+          "en": "the broadest independent claim",
+          "ko": "가장 넓은 독립항"
+        },
+        {
+          "en": "good catch",
+          "ko": "잘 짚으셨어요/좋은 지적입니다"
+        },
+        {
+          "en": "dependent claims",
+          "ko": "종속항"
+        },
+        {
+          "en": "lack of support",
+          "ko": "(청구항) 뒷받침 부족"
+        },
+        {
+          "en": "read too narrowly",
+          "ko": "너무 좁게 해석되다"
+        }
+      ]
+    },
+    {
+      "id": "patent-office",
+      "categoryId": "patent",
+      "title": "거절이유(OA) 대응 논의",
+      "order": 3,
+      "dialogue": [
+        {
+          "speaker": "them",
+          "en": "We received the office action. The examiner rejected claims 1 through 5 as obvious over two references.",
+          "ko": "거절이유통지서를 받았습니다. 심사관이 두 건의 선행문헌을 근거로 청구항 1~5를 진보성 부정(자명)으로 거절했습니다."
+        },
+        {
+          "speaker": "me",
+          "en": "Did they combine the two references? I don't think either one teaches our pH-triggered mechanism.",
+          "ko": "두 문헌을 결합한 건가요? 둘 다 저희의 pH 유발 메커니즘을 개시하고 있진 않은 것 같은데요."
+        },
+        {
+          "speaker": "them",
+          "en": "Exactly our angle. We'll argue there's no motivation to combine, and that neither reference discloses the pH threshold.",
+          "ko": "바로 그 지점을 노릴 겁니다. 결합할 동기가 없고, 어느 문헌도 그 pH 임계값을 개시하지 않는다고 주장하겠습니다."
+        },
+        {
+          "speaker": "me",
+          "en": "We also have comparative data showing our survival rate is far higher. Would that help rebut the obviousness rejection?",
+          "ko": "저희 균 생존율이 훨씬 높다는 비교 데이터도 있어요. 그게 자명성 거절을 반박하는 데 도움이 될까요?"
+        },
+        {
+          "speaker": "them",
+          "en": "Very much — unexpected results are strong evidence. Can you give me a clean side-by-side table?",
+          "ko": "아주요 — 예상치 못한 효과는 강력한 증거입니다. 깔끔한 비교표를 하나 주실 수 있나요?"
+        },
+        {
+          "speaker": "me",
+          "en": "I'll prepare that. Do we need to amend the claims, or can we respond on arguments alone?",
+          "ko": "준비하겠습니다. 청구항을 보정해야 하나요, 아니면 의견서만으로 대응이 가능한가요?"
+        },
+        {
+          "speaker": "them",
+          "en": "I'd add the pH range into claim 1 to be safe, and keep the broad version in a continuation later.",
+          "ko": "안전하게 청구항 1에 pH 범위를 넣고, 넓은 버전은 나중에 분할·계속출원으로 남겨두는 게 좋겠습니다."
+        },
+        {
+          "speaker": "me",
+          "en": "Makes sense. Let's lock the response before the deadline — when is it due?",
+          "ko": "이해했습니다. 기한 전에 대응안을 확정하죠 — 언제까지인가요?"
+        },
+        {
+          "speaker": "them",
+          "en": "The statutory deadline is in two months, but let's aim to file two weeks early.",
+          "ko": "법정 기한은 두 달 뒤지만, 2주 앞당겨 제출하는 걸 목표로 합시다."
+        }
+      ],
+      "keyExpressions": [
+        {
+          "en": "office action",
+          "ko": "거절이유통지서(OA)"
+        },
+        {
+          "en": "rejected as obvious over two references",
+          "ko": "두 선행문헌에 비추어 진보성 부정으로 거절되다"
+        },
+        {
+          "en": "no motivation to combine",
+          "ko": "(선행문헌을) 결합할 동기가 없다"
+        },
+        {
+          "en": "unexpected results",
+          "ko": "예상치 못한 효과"
+        },
+        {
+          "en": "amend the claims",
+          "ko": "청구항을 보정하다"
+        }
+      ]
+    },
+    {
+      "id": "patent-license",
+      "categoryId": "patent",
+      "title": "특허 라이선싱 논의",
+      "order": 4,
+      "dialogue": [
+        {
+          "speaker": "them",
+          "en": "We're interested in licensing your encapsulation patent for our own probiotic line. How open are you to that?",
+          "ko": "저희 자체 프로바이오틱 제품군에 귀사의 캡슐화 특허를 라이선스받고 싶습니다. 어느 정도 열려 있으신가요?"
+        },
+        {
+          "speaker": "me",
+          "en": "We're open to an out-license, but it would need to be non-exclusive — we still use the technology in-house.",
+          "ko": "아웃라이선싱은 열려 있지만, 비독점이어야 합니다 — 저희도 이 기술을 사내에서 계속 쓰거든요."
+        },
+        {
+          "speaker": "them",
+          "en": "Non-exclusive works for us. What kind of royalty structure did you have in mind?",
+          "ko": "비독점이면 저희도 괜찮습니다. 로열티 구조는 어떤 걸 생각하고 계셨나요?"
+        },
+        {
+          "speaker": "me",
+          "en": "Typically a running royalty on net sales, plus a modest upfront fee. The exact rate depends on the field of use.",
+          "ko": "보통 순매출 대비 경상 로열티에 소액의 선급금을 더합니다. 정확한 요율은 실시 분야에 따라 달라집니다."
+        },
+        {
+          "speaker": "them",
+          "en": "Understood. Could we limit the license to dietary supplements and carve out cosmetics?",
+          "ko": "알겠습니다. 라이선스를 건강기능식품으로 한정하고 화장품은 제외할 수 있을까요?"
+        },
+        {
+          "speaker": "me",
+          "en": "That's fine — a field-of-use limitation actually suits us, since we're expanding the cosmetics side ourselves.",
+          "ko": "좋습니다 — 실시 분야 제한은 오히려 저희에게 맞습니다. 화장품 쪽은 저희가 직접 확장 중이거든요."
+        },
+        {
+          "speaker": "them",
+          "en": "Great. We'd also want the patents kept in force in our key markets. Who handles maintenance fees?",
+          "ko": "좋네요. 저희 주요 시장에서 특허가 유지되기를 바랍니다. 유지료는 누가 부담하나요?"
+        },
+        {
+          "speaker": "me",
+          "en": "We'll keep them maintained, and I'll have our attorney send over a term sheet to move this forward.",
+          "ko": "저희가 유지하겠습니다. 진행을 위해 저희 변리사가 텀시트를 보내드리도록 하겠습니다."
+        }
+      ],
+      "keyExpressions": [
+        {
+          "en": "an out-license / non-exclusive",
+          "ko": "아웃라이선싱(외부 실시허락) / 비독점"
+        },
+        {
+          "en": "running royalty on net sales",
+          "ko": "순매출 대비 경상 로열티"
+        },
+        {
+          "en": "field-of-use limitation",
+          "ko": "실시 분야 제한"
+        },
+        {
+          "en": "kept in force / maintenance fees",
+          "ko": "(특허를) 유지하다 / 특허 유지료"
+        },
+        {
+          "en": "term sheet",
+          "ko": "텀시트(주요 조건 합의서)"
+        }
+      ]
+    },
+    {
+      "id": "patent-design",
+      "categoryId": "patent",
+      "title": "침해·회피 설계 검토",
+      "order": 5,
+      "dialogue": [
+        {
+          "speaker": "them",
+          "en": "Before we launch the new serum, I ran a freedom-to-operate check. There's one competitor patent worth a closer look.",
+          "ko": "새 세럼 출시 전에 자유실시 검토를 돌렸는데, 좀 더 들여다볼 만한 경쟁사 특허가 하나 있습니다."
+        },
+        {
+          "speaker": "me",
+          "en": "Which claim is the concern? Our delivery system is fairly different from what's on the market.",
+          "ko": "어느 청구항이 문제인가요? 저희 전달 시스템은 시중 제품과 꽤 다른데요."
+        },
+        {
+          "speaker": "them",
+          "en": "Their independent claim covers a peptide combined with a liposome carrier — that reads onto your current formula.",
+          "ko": "그쪽 독립항이 펩타이드와 리포좀 담체의 조합을 포함하는데 — 그게 지금 제형에 그대로 걸립니다."
+        },
+        {
+          "speaker": "me",
+          "en": "So we'd literally infringe as it stands. Could we design around it by switching the carrier?",
+          "ko": "그럼 지금 상태로는 문자 그대로 침해가 되겠네요. 담체를 바꿔서 회피 설계를 할 수 있을까요?"
+        },
+        {
+          "speaker": "them",
+          "en": "That's the cleanest route. If you use a non-liposomal carrier, you fall outside every element of the claim.",
+          "ko": "그게 가장 깔끔한 방법입니다. 리포좀이 아닌 담체를 쓰면 청구항의 모든 구성요소에서 벗어나게 됩니다."
+        },
+        {
+          "speaker": "me",
+          "en": "We tested a nanoemulsion that performed comparably. Would that be a safe design-around?",
+          "ko": "성능이 비슷하게 나온 나노에멀전을 시험했는데, 그게 안전한 회피 설계가 될까요?"
+        },
+        {
+          "speaker": "them",
+          "en": "Likely yes, but let me confirm it doesn't fall under the doctrine of equivalents before you commit.",
+          "ko": "그럴 가능성이 높지만, 확정하기 전에 균등론에 걸리지 않는지 제가 확인해 보겠습니다."
+        },
+        {
+          "speaker": "me",
+          "en": "Please do. I'd rather adjust the formula now than face an infringement claim after launch.",
+          "ko": "꼭 확인해 주세요. 출시 후에 침해 주장을 받느니 지금 제형을 조정하는 편이 낫습니다."
+        },
+        {
+          "speaker": "them",
+          "en": "Agreed. I'll write up a formal FTO opinion so we have it on record.",
+          "ko": "동의합니다. 기록으로 남기도록 정식 자유실시 의견서를 작성하겠습니다."
+        }
+      ],
+      "keyExpressions": [
+        {
+          "en": "freedom-to-operate (FTO) check",
+          "ko": "자유실시 검토(FTO)"
+        },
+        {
+          "en": "reads onto your formula",
+          "ko": "(청구항이) 제형에 그대로 걸리다/읽히다"
+        },
+        {
+          "en": "design around it",
+          "ko": "회피 설계를 하다"
+        },
+        {
+          "en": "doctrine of equivalents",
+          "ko": "균등론"
+        },
+        {
+          "en": "infringement claim",
+          "ko": "침해 주장/침해 청구"
+        }
+      ]
     }
   ]
 }
