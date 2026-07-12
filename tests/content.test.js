@@ -18,13 +18,15 @@ describe('content.json', () => {
     const orphans = content.situations.filter((s) => !ids.has(s.categoryId));
     expect(orphans).toEqual([]);
   });
-  it('has 57 situations', () => {
-    expect(content.situations.length).toBe(57);
+  it('has 88 situations', () => {
+    expect(content.situations.length).toBe(88);
   });
   it('has the expected number of situations per category', () => {
     const expected = {
       rnd: 8, techsales: 5, techpt: 4, tour: 6, conference: 4, sourcing: 5,
       marketing: 4, brand: 3, quality: 4, hr: 3, admin: 3, pr: 3, patent: 5,
+      meeting: 4, videocall: 3, onboarding: 3, expo: 5, partnership: 4,
+      negotiation: 3, interview: 3, networking: 3, businesstrip: 3,
     };
     const counts = {};
     for (const s of content.situations) {
